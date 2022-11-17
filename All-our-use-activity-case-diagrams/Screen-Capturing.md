@@ -86,13 +86,13 @@ Feature: Use Case Screen Capturing
 
 This was the first draft of creating the main view of the application with panel where and how to select a screen or a window.
 
-![image.png](/.attachments/image-908ae74d-fea1-4fa1-b0ab-b24352d6c323.png)
+[[/.attachments/image-908ae74d-fea1-4fa1-b0ab-b24352d6c323.png|Initial draft design iteration image]]
 
 ### 2.4.2 First design iteration
 
 After another design iteration, we landed on this design, which will probably be just a temporary solution, because there probably are many things we didn't consider into this design iteration.
 
-![image.png](/.attachments/image-200b5f80-fb5c-4423-95be-93b24704c15c.png)
+[[/.attachments/image-200b5f80-fb5c-4423-95be-93b24704c15c.png|First design iteration image]]
 
 # 3. Special Requirements
 

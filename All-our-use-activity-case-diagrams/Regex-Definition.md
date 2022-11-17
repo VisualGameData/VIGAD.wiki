@@ -78,13 +78,13 @@ Feature: Use Case Regex Definition
 
 This was the first draft of creating the regex definition area.
 
-![image.png](/.attachments/image-48566b67-4220-48c5-9f25-925d10f5c766.png)
+[[/.attachments/image-48566b67-4220-48c5-9f25-925d10f5c766.png|Initial draft design of regex definition]]
 
 ### 2.4.2 First design iteration
 
 After another design iteration, we landed on this design, which will probably be just a temporary solution, because there probably are many things we didn't consider into this design iteration.
 
-![image.png](/.attachments/image-2c5497fc-0bb6-4dec-ab6b-717151fcce62.png)
+[[/.attachments/image-2c5497fc-0bb6-4dec-ab6b-717151fcce62.png|First design iteration of regex definition]]
 
 # 3. Special Requirements
 
