@@ -17,7 +17,8 @@ The flow how to enter a Regular Expression is quite simple explained.
 
 ## 2.2 Activity Diagram
 
-![regex-definition-use-case-diagrams.png](/.attachments/regex-definition-use-case-diagrams-c0a45ab0-b943-4b91-ae0f-d40bab003e1a.png)
+![regex-definition-use-case-diagrams.png]()
+[[/.attachments/regex-definition-use-case-diagrams-c0a45ab0-b943-4b91-ae0f-d40bab003e1a.png|Regex definition activity diagram]]
 
 ## 2.3 Feature Files
 
