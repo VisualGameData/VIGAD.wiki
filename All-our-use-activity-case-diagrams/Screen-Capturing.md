@@ -18,11 +18,7 @@ The flow how to start the screen recording is as followed
 
 ## 2.2 Activity Diagram
 
-![screen-recording-use-case-diagrams.png](/.attachments/screen-recording-use-case-diagrams-4061d3e7-d5ea-4530-aaf9-b49044a12a88.png)
-
-[[/.attachments/screen-recording-use-case-diagrams-4061d3e7-d5ea-4530-aaf9-b49044a12a88.png|ALT TEXT]]
-
-![screen-recording-use-case-diagrams.png](https://github.com/VisualGameData/VIGAD.wiki/.attachments/screen-recording-use-case-diagrams-4061d3e7-d5ea-4530-aaf9-b49044a12a88.png)
+[[/.attachments/screen-recording-use-case-diagrams-4061d3e7-d5ea-4530-aaf9-b49044a12a88.png|Screen capturing activity diagram]]
 
 ## 2.3 Feature Files
 
