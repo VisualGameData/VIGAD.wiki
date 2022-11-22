@@ -1,7 +1,7 @@
 # This is a list of our activity use case diagrams
 
-1. [Screen Capturing](/All-our-use-activity-case-diagrams/Screen-Capturing )
-2. [Regex Definition](/All-our-use-activity-case-diagrams/Regex-Definition)
+1. [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )
+2. [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )
 3. *tbd*
 4. *tbd*
 5. *tbd*
