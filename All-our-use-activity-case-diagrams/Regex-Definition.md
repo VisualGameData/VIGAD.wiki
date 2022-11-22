@@ -94,7 +94,7 @@ After another design iteration, we landed on this design, which will probably be
 
 ## 4.1 Screen/Window is selected
 
-To enter a Regular Expression into the user interface, [a screen/windows has to be selected](/All-our-use-activity-case-diagrams/Screen-Capturing ). Or even better a specific region in that window is selected therefore the OCR (Optical Character Recognition) software can better detect and analyse the text and properly apply regular expressions on it.
+To enter a Regular Expression into the user interface, [a screen/windows has to be selected](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing ). Or even better a specific region in that window is selected therefore the OCR (Optical Character Recognition) software can better detect and analyse the text and properly apply regular expressions on it.
 
 # 5. Postconditions
 
