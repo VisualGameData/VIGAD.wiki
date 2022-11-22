@@ -13,7 +13,7 @@ The flow how to start the screen recording is as followed
 1. You need to either select a screen or window of an application.
 2. Now you can start the screen capture and then the user interface will update and will show you a preview of the selected screen/window.
 3. Now you can define a specific location where the information are displayed.
-4. Then you need to [define the Regular Expression](/All-our-use-activity-case-diagrams/Regex-Definition).
+4. Then you need to [define the Regular Expression](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition ).
 5. And now the information will be captured, processed and provided via various interfaces.
 
 ## 2.2 Activity Diagram
