@@ -97,8 +97,8 @@ This section will explain the different use cases, you could see in the Use Case
 
 Until the end of the 3. Semester we plan to implement:
 
-1. [Screen Capturing Use Case](/All-our-use-activity-case-diagrams/Screen-Capturing )
-2. [Regex Definition Use Case](/All-our-use-activity-case-diagrams/Regex-Definition)
+1. [Screen Capturing Use Case](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )
+2. [Regex Definition Use Case](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition)
 
 `tbd`
 
