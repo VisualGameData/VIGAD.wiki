@@ -1,8 +1,5 @@
-# Software Architecture Document
-
 # Table of Contents
 
-- [Software Architecture Document](#software-architecture-document)
 - [Table of Contents](#table-of-contents)
   - [1. Introduction](#1-introduction)
     - [1.1 Purpose](#11-purpose)
@@ -99,8 +96,8 @@ tbd
 ## 4. Use-Case View
 
 <!-- embeed your overall usecase diagram -->
-tbd
-<!-- ![Overall-Use-Case-Diagram]() -->
+
+![Overall-Use-Case-Diagram]()
 
 ### 4.1 Use-Case Realizations
 
@@ -132,9 +129,9 @@ n/a
 
 ## 8. Implementation View
 
-Class Diagram (work in progress):
+Class Diagram:
 
-[[/.attachments/proc-uml.svg|Class Diagram]]
+![Class Diagram]()
 
 ### 8.1 Overview
 
