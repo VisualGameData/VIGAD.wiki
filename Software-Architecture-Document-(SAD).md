@@ -9,7 +9,7 @@
     - [1.5 Overview](#15-overview)
   - [2. Architectural Representation](#2-architectural-representation)
   - [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints)
-    - [MVC](#mvc)
+    - [MVVM](#mvvm)
     - [Front end](#front-end)
     - [Back end](#back-end)
   - [4. Use-Case View](#4-use-case-view)
@@ -56,9 +56,9 @@ This document describes the architecture of the Vigad project.
 | --------------------------------------------------------------------------|:----------:| ------------------------- |
 | [Vigad Blog](https://vigad.wordpress.com/)     | 2022-11-30 | Vigad Team     |
 | [Repository on GitHub](https://github.com/VisualGameData/VIGAD)  | 2022-11-30 | Vigad Team     |
-| [UC1 Screen Capturing](./All-our-use-activity-case-diagrams/Screen-Capturing.md)             | 2022-11-30 | Vigad Team     |
-| [UC2 Regex Definition](./All-our-use-activity-case-diagrams/Regex-Definition.md)             | 2022-11-30 | Vigad Team     |
-| [SRS](./Software-Requirements-Specification-(SRS).md)                        | 2022-11-30 | Vigad Team     |
+| [UC1 Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing)             | 2022-11-30 | Vigad Team     |
+| [UC2 Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition)             | 2022-11-30 | Vigad Team     |
+| [SRS](https://github.com/VisualGameData/VIGAD/wiki/Software-Requirements-Specification-(SRS))                        | 2022-11-30 | Vigad Team     |
 
 ### 1.5 Overview
 
@@ -67,39 +67,47 @@ as the logical, deployment, implementation and data views of our application.
 
 ## 2. Architectural Representation
 
-<!-- Model view controller ... bla bla -->
-
-![MVC]()
-
-<https://www.techyourchance.com/wp-content/uploads/2015/06/MVC_MVP.png>
-
-The front end internally follows the MVVM pattern which can be depicted as following.
-This pattern separates the View components again into a funcional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
-![MVVM](>
+The general architectural structure for Vigad can be split into a frontend and backend. The frontend implements the user interface and the interaction with the backend functionallities. The backend for instance will provide all desktop sources which are available, and these can be used in the frontend to show the user a preview. Additionally the backend contains the complex functionallity of handeling the regex capturing and computational problems. The following UML diagram gives a simple architectural overview over everything.
 
 Architectural UML Diagram:
 
 ![Architectural UML Diagram](https://media.discordapp.net/attachments/1027506708517490728/1047819737574412328/architecual-uml-diagram.png?width=633&height=700)
 
+The front end internally follows the MVVM pattern which can be depicted as following.
+
+This pattern connects the View and the Model via two-way data bindings. Actual DOM manipulations and output formatting are abstracted away into Directives and Filters
+
+This pattern separates the View components again into a funcional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
+
+[[/.attachments/2022-12-01-13-31-25.png|Vue MVVM]]
+
+<https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel>
+
+The backend it self doesn't use a framework like that, we created a appropiate structure which is realised via TypeScript Classes and ES Moduls via these moduls we let them work with each other.
+
 ## 3. Architectural Goals and Constraints
 
 <!-- your MVC tool -->
 
-### MVC
+### MVVM
 
-As mentioned in chapter two the frontend uses the MVC pattern. This enables a clean software architecture with separate model view and controller.
+As mentioned in chapter two frontend and backend are using the MVVM pattern. This is the way how a Vue application handels its functionallities.
 
 ### Front end
 
-tbd
+The desktop application is written in TypeScript (superset of JavaScript). The electron library enables us to use webtechnologies like Vue.js to write a desktop frontend like a website, which enables easy development and gives us access to the MVVM pattern which Vue uses.
+
+- Model: domain specific classes modeled after backend classes
+- View: activities
+- ViewModel: specific functionalities and network operations
 
 ### Back end
 
-tbd
+The backend is also written with TypeScript, because this contains all the core functionallities for our dekstop application it is not a split up into service like Website(Frontend) and Server(Backend). Therefore we integrated this directly into our frontend code but we are using a apporpiate strucutre for proper object orientet programming.
 
 ## 4. Use-Case View
 
-<!-- embeed your overall usecase diagram -->
+For a better overview you can see a clear overall use case here which shows how everything is setup and works with each other.
 
 ![Overall Use Case Diagram](https://cdn.discordapp.com/attachments/1027506708517490728/1034064228534997072/VIGAD_Use-Case.jpg)
 
@@ -111,13 +119,15 @@ n/a
 
 ### 5.1 Overview
 
-<!-- (MVC) high level diagram -->
+The MVC overview of our application would follow the way that the view is the browser window which electron provides and Vue.js controls the content of the browser window. The Controller contains as already mention Vue.js, Electron and Node.js. Vue controlls the View, Node has the access to low level functionallities like the filesystem and electron provides a way to access system specific APIs and functionallities like fetching screen and application sources.
 
-tbd
+![MVC Overview](https://cdn.discordapp.com/attachments/1027506708517490728/1047866674935775304/image.png)
 
 ### 5.2 Architecturally Significant Design Packages
 
 <!-- Class diagram with clearly marked sections of MVC -->
+
+Currently we do not have a proper diagram which showcases both system class diagrams together because we could find a way to generate a class diagram out of the Vue components.
 
 tbd
 
@@ -127,9 +137,7 @@ n/a
 
 ## 7. Deployment View
 
-<!-- if you have a server/client architecture, you need to show where the parts are deployed. Even if you don't have anything complex, hand in this diagram - use correct UML -->
-
-n/a
+Currently there is no need for any deployments. The desktop application works as a standalone application which can be installed and isn't dependend on any other services.
 
 ## 8. Implementation View
 
@@ -146,10 +154,6 @@ n/a
 n/a
 
 ## 9. Data View
-
-<!-- Database ER-Diagram:
-
-![Database ER-Diagram]() -->
 
 n/a
 
