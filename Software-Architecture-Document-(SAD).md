@@ -79,7 +79,7 @@ This pattern separates the View components again into a funcional part (the View
 
 Class diagram
 
-[Class Diagram](https://github.com/VisualGameData/VIGAD/blob/main/docs/proc-uml.svg)
+![Class Diagram](https://github.com/VisualGameData/VIGAD/blob/main/docs/proc-uml.svg)
 
 ## 3. Architectural Goals and Constraints
 
