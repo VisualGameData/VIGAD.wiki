@@ -77,6 +77,10 @@ The front end internally follows the MVVM pattern which can be depicted as follo
 This pattern separates the View components again into a funcional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
 ![MVVM](>
 
+Class diagram
+
+[Class Diagram](https://github.com/VisualGameData/VIGAD/blob/main/docs/proc-uml.svg)
+
 ## 3. Architectural Goals and Constraints
 
 <!-- your MVC tool -->
