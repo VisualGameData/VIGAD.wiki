@@ -40,7 +40,7 @@ Planned Subsystems are:
 
 ### 1.5 Overview
 
-The following chapter provides an overview of this project with vision and overall Use Case Diagram. The third chapter (Requirements Specification) delivers more details about the specific requirements in terms of functionality, usability and design parameters. Finally, there is a chapter with supporting information.
+The following chapter provides an overview of this project with vision and overall Use Case Diagram. The third chapter (Requirements Specification) delivers more details about the specific requirements in terms of functionality, usability, and design parameters. Finally, there is a chapter with supporting information.
 
 ## 2. Overall Description
 
@@ -142,7 +142,7 @@ To provide the best desktop application performance, we aim to keep the response
 
 #### 3.5.1 Coding Standards
 
-We are going to write the code by using all of the most common clean code standards. For example, we will name our variables and methods by their functionalities. This will keep the code easy to read by everyone and make further development much easier.
+We are going to write the code by using all the most common clean code standards. For example, we will name our variables and methods by their functionalities. This will keep the code easy to read by everyone and make further development much easier.
 
 `tbd` add more clear code standards
 
