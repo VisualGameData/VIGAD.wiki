@@ -30,13 +30,13 @@
 
 ### 1.1 Purpose
 
-This document provides an overview of our software architecture. With several different architectural views it depicts different aspects of the system. It is intended to capture and convey the significant architectural decisions which have been made for the system.
+This document provides an overview of our software architecture. With several architectural views, it depicts different aspects of the system. It is intended to capture and convey the significant architectural decisions which have been made for the system.
 
 ### 1.2 Scope
 
 This document describes the architecture of the Vigad project.
 
-### 1.3 Definitions, Acronyms and Abbreviations
+### 1.3 Definitions, Acronyms, and Abbreviations
 
 | Abbrevation | Description                            |
 | ----------- | -------------------------------------- |
@@ -62,28 +62,28 @@ This document describes the architecture of the Vigad project.
 
 ### 1.5 Overview
 
-This document contains the architectural representation, goals and constraints as well
-as the logical, deployment, implementation and data views of our application.
+This document contains the architectural representation, goals, and constraints as well
+as the logical, deployment, implementation, and data views of our application.
 
 ## 2. Architectural Representation
 
-The general architectural structure for Vigad can be split into a frontend and backend. The frontend implements the user interface and the interaction with the backend functionallities. The backend for instance will provide all desktop sources which are available, and these can be used in the frontend to show the user a preview. Additionally the backend contains the complex functionallity of handeling the regex capturing and computational problems. The following UML diagram gives a simple architectural overview over everything.
+The general architectural structure for Vigad can be split into a frontend and backend. The frontend implements the user interface and the interaction with the backend functionalities. The backend for instance will provide all desktop sources which are available, and these can be used in the frontend to show the user a preview. Additionally, the backend contains the complex functionality of handling the regex capturing and computational problems. The following UML diagram gives a simple architectural overview over everything.
 
 Architectural UML Diagram:
 
 ![Architectural UML Diagram](https://media.discordapp.net/attachments/1027506708517490728/1047819737574412328/architecual-uml-diagram.png?width=633&height=700)
 
-The front end internally follows the MVVM pattern which can be depicted as following.
+The front end internally follows the MVVM pattern, which can be depicted as following.
 
 This pattern connects the View and the Model via two-way data bindings. Actual DOM manipulations and output formatting are abstracted away into Directives and Filters
 
-This pattern separates the View components again into a funcional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
+This pattern separates the View components again into a functional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
 
 [[/.attachments/2022-12-01-13-31-25.png|Vue MVVM]]
 
 <https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel>
 
-The backend it self doesn't use a framework like that, we created a appropiate structure which is realised via TypeScript Classes and ES Moduls via these moduls we let them work with each other.
+The backend itself doesn't use a framework like that, we created an appropriate structure which is realized via TypeScript Classes and ES Models via these models we let them work with each other.
 
 ## 3. Architectural Goals and Constraints
 
@@ -91,23 +91,23 @@ The backend it self doesn't use a framework like that, we created a appropiate s
 
 ### MVVM
 
-As mentioned in chapter two frontend and backend are using the MVVM pattern. This is the way how a Vue application handels its functionallities.
+As mentioned in chapter two, frontend and backend are using the MVVM pattern. This is the way how a Vue application handles its functionalities.
 
 ### Front end
 
-The desktop application is written in TypeScript (superset of JavaScript). The electron library enables us to use webtechnologies like Vue.js to write a desktop frontend like a website, which enables easy development and gives us access to the MVVM pattern which Vue uses.
+The desktop application is written in TypeScript (superset of JavaScript). The electron library enables us to use web technologies like Vue.js to write a desktop frontend like a website, which enables easy development and gives us access to the MVVM pattern which Vue uses.
 
-- Model: domain specific classes modeled after backend classes
+- Model: domain specific classes modelled after backend classes
 - View: activities
 - ViewModel: specific functionalities and network operations
 
 ### Back end
 
-The backend is also written with TypeScript, because this contains all the core functionallities for our dekstop application it is not a split up into service like Website(Frontend) and Server(Backend). Therefore we integrated this directly into our frontend code but we are using a apporpiate strucutre for proper object orientet programming.
+The backend is also written with TypeScript, because this contains all the core functionalities for our desktop application it is not a split up into service like Website (Frontend) and Server (Backend). Therefore, we integrated this directly into our frontend code, but we are using an appropriate structure for proper object-oriented programming.
 
 ## 4. Use-Case View
 
-For a better overview you can see a clear overall use case here which shows how everything is setup and works with each other.
+For a better overview, you can see a clear overall use case here which shows how everything is setup and works with each other.
 
 ![Overall Use Case Diagram](https://cdn.discordapp.com/attachments/1027506708517490728/1034064228534997072/VIGAD_Use-Case.jpg)
 
@@ -119,7 +119,7 @@ n/a
 
 ### 5.1 Overview
 
-The MVC overview of our application would follow the way that the view is the browser window which electron provides and Vue.js controls the content of the browser window. The Controller contains as already mention Vue.js, Electron and Node.js. Vue controlls the View, Node has the access to low level functionallities like the filesystem and electron provides a way to access system specific APIs and functionallities like fetching screen and application sources.
+The MVC overview of our application would follow the way that the view is the browser window which electron provides and Vue.js controls the content of the browser window. The Controller contains as already mention Vue.js, Electron and Node.js. Vue controls the View, Node has the access to low level functionalities like the filesystem and electron provides a way to access system specific APIs and functionalities like fetching screen and application sources.
 
 ![MVC Overview](https://cdn.discordapp.com/attachments/1027506708517490728/1047866674935775304/image.png)
 
@@ -127,7 +127,7 @@ The MVC overview of our application would follow the way that the view is the br
 
 <!-- Class diagram with clearly marked sections of MVC -->
 
-Currently we do not have a proper diagram which showcases both system class diagrams together because we could find a way to generate a class diagram out of the Vue components.
+Currently, we do not have a proper diagram which showcases both system class diagrams together because we could find a way to generate a class diagram out of the Vue components.
 
 tbd
 
@@ -137,7 +137,7 @@ n/a
 
 ## 7. Deployment View
 
-Currently there is no need for any deployments. The desktop application works as a standalone application which can be installed and isn't dependend on any other services.
+Currently, there is no need for any deployments. The desktop application works as a standalone application which can be installed and isn't dependent on any other services.
 
 ## 8. Implementation View
 
