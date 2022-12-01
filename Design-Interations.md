@@ -18,7 +18,6 @@ There will be many more panels like the regex definition, settings, account and 
 
 This mock-up showcases the regex definition panel in all its glory.
 
-![image.png]()
 [[/.attachments/image-1df190a4-2696-41b9-987e-bdcc015ee1e9.png|Regex definition panel]]
 
 ## 2.1 Refining Components and improving UX
