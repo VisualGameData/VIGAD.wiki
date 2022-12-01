@@ -77,9 +77,9 @@ The front end internally follows the MVVM pattern which can be depicted as follo
 This pattern separates the View components again into a funcional part (the ViewModel) and a purely representational part (View) while the model remains analogous to the back end.
 ![MVVM](>
 
-Architecual UML Diagram:
+Architectural UML Diagram:
 
-[[/.attachments/architecual-uml-diagram-png|Architecual UML Diagram]]
+![Architectural UML Diagram](https://media.discordapp.net/attachments/1027506708517490728/1047819737574412328/architecual-uml-diagram.png?width=633&height=700)
 
 ## 3. Architectural Goals and Constraints
 
