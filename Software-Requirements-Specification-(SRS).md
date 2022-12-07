@@ -12,12 +12,12 @@ Actors of this application can be users.
   
 Planned Subsystems are:
 
-`tbd`
+* Capturing Desktop/Screen:
+The capturing of a specific part of the screen is the most important part for our project. This is also the first thing you will do with the application. With our user interface it should be easy to setup your capturing. It should be responsive and intuitive to use.
+* Data Analysis:
+The captured data in its raw form will not be usable. Thats why we will implement a regex subsystem to filter out the garbage of the raw data. The user should then be able to define his/her own regex for an individual usage.
 
-- Recording Desktop/Screen
-- Use machine learning on the recorded video source ad the same time
-- Storing Data
-- Live streaming Data
+(`tbd`)
 
 ### 1.3 Definitions, Acronyms and Abbreviations
 
@@ -35,8 +35,9 @@ Planned Subsystems are:
 | Title | Date | Publishing organization |
 | ---------|:----------:| ----- |
 | [Vigad Blog](https://vigad.wordpress.com/) | 18.10.2022 | Vigad Team |
-| [Azure DevOps](https://dev.azure.com/VIGAD/VIGAD) | 18.10.2022 | Vigad Team |
+| [Vigad Azure](https://dev.azure.com/VIGAD/VIGAD) | 18.10.2022 | Vigad Team |
 | [Vigad Github](https://github.com/VisualGameData/VIGAD) | 17.11.2022 | Vigad Team |
+| [Vigad Zenhub](https://app.zenhub.com/workspaces/vigad-6375ed2fd953eb82a89b3b8c/board) | 17.11.2022 | Vigad Team |
 
 ### 1.5 Overview
 
