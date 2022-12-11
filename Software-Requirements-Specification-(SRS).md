@@ -35,7 +35,6 @@ The captured data in its raw form will not be usable. Thats why we will implemen
 | Title | Date | Publishing organization |
 | ---------|:----------:| ----- |
 | [Vigad Blog](https://vigad.wordpress.com/) | 18.10.2022 | Vigad Team |
-| [Vigad Azure](https://dev.azure.com/VIGAD/VIGAD) | 18.10.2022 | Vigad Team |
 | [Vigad Github](https://github.com/VisualGameData/VIGAD) | 17.11.2022 | Vigad Team |
 | [Vigad Zenhub](https://app.zenhub.com/workspaces/vigad-6375ed2fd953eb82a89b3b8c/board) | 17.11.2022 | Vigad Team |
 
