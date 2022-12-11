@@ -29,3 +29,17 @@ Therefore, we let us inspire a bit from OBS and Streamlabs, but in reality we cr
 [[/.attachments/image-fee0a361-5f94-4d94-beaf-3363c77bad93.png|Refining Components and improving UX]]
 
 This refined mock-up showcases the new menu bar as well as the more user-friendly regular expression panel.
+
+# 3. Final MVP design 
+
+To finalize our design we redesign many things with Vuetify components which are based on the Material Design Guidelines. With these components we hoped and in our opinion also achieved a great design for the MVP.
+
+There are two main parts of the applications which are interesting. First, the source selection.
+
+![image](https://user-images.githubusercontent.com/70775490/206904928-c15c19cd-740e-4814-95c7-85662439f393.png)
+
+Additionally, the Regex definition part, which changes a lot.
+
+![image](https://user-images.githubusercontent.com/70775490/206904983-b60ebc56-8c40-4c0a-b82a-1be816b5949e.png)
+
+We are quite happy with the changes to the new UI.
