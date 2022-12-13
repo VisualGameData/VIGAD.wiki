@@ -144,7 +144,7 @@ Currently, there is no need for any deployments. The desktop application works a
 
 Class Diagram:
 
-![Vigad Class Diagram](https://github.com/VisualGameDataa/VIGAD/blob/main/docs/proc-uml.svg)
+![Vigad Class Diagram](https://github.com/VisualGameData/VIGAD/blob/main/docs/proc-uml.svg)
 
 ### 8.1 Overview
 
