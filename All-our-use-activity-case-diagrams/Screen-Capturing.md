@@ -18,16 +18,14 @@ The flow how to start the screen recording is as followed
 
 ## 2.2 Activity Diagram
 
-[[/.attachments/screen-recording-use-case-diagrams-4061d3e7-d5ea-4530-aaf9-b49044a12a88.png|Screen capturing activity diagram]]
+[[/.attachments/screen-recording-use-case.png|Screen capturing activity diagram]]
 
 ## 2.3 Feature Files
 
 ```Gherkin
 Feature: Use Case Screen Capturing
   As a user
-  I have a specific part of a Screen on my Computer and want to capture it for example a game. 
-  I want to define an area so the program knows where it has to capture my specific part on the screen.
-  Therefore I want to choose on which screen or application it should capture the screen.
+  I want to capture the data from my capture areas as easy as possible.
 
   Scenario: I want to capture my screen
     Given there are no screens selected
@@ -52,12 +50,6 @@ Feature: Use Case Screen Capturing
     When I click on one area I can choose between delete and edit
     Then I click on delete
     Then the selected area disappears
-
-  Scenario: I want to edit a capture area
-    Given there are capture areas given
-    When I click on one area I can choose between delete and edit
-    Then I click on edit
-    Then I can edit the selected area
 ```
 <!--
 [.feature File Screen Capturing]()

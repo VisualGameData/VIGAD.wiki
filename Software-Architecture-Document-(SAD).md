@@ -58,6 +58,7 @@ This document describes the architecture of the Vigad project.
 | [Repository on GitHub](https://github.com/VisualGameData/VIGAD)  | 2022-11-30 | Vigad Team     |
 | [UC1 Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing)             | 2022-11-30 | Vigad Team     |
 | [UC2 Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition)             | 2022-11-30 | Vigad Team     |
+| [UC3 Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition)             | 2022-12-12 | Vigad Team     |
 | [SRS](https://github.com/VisualGameData/VIGAD/wiki/Software-Requirements-Specification-(SRS))                        | 2022-11-30 | Vigad Team     |
 
 ### 1.5 Overview
