@@ -2,7 +2,7 @@
 
 ## 1.1 Brief Description
 
-With this use case the user can set up multiple area on his source to capture the data.
+With this use case the user can set up multiple area on his source to capture the data. Which is similar to a CRUD system but regarding the capture areas.
 
 # 2. Flow of Events
 
