@@ -10,8 +10,8 @@ With this use case the user can set up multiple area on his source to capture th
 
 The flow how to define the capture area is quite simple explained.
 
-1. You click on the button "Add Capture Area"
-2. Then a new resizable overlay appears in the upper left corner of your source.
+1. You click on the button “Add Capture Area”
+2. Then a new resizeable overlay appears in the upper left corner of your source.
 3. You can move it by click and hold inside the overlay.
 4. Resizing is possible too by click and holding the little squares in the corners of the overlay.
 
@@ -63,9 +63,16 @@ This was the first draft of creating the capture area definition area.
 
 ### 2.4.2 First design iteration
 
-This was our first design iteration. Here we don´t have a seperate recording view. Its located right under the area definition.
+This was our first design iteration. Here we don't have a separate recording view. It's located right under the area definition.
 
 [[/.attachments/capture-area-first-designiteration.png|First design iteration of capture area definition]]
+
+### 2.4.3 MVP design 
+
+We finally settled on a design which is perfect for the MVP. In the preview, you can see a resizeable and draggable rectangle which represents the part where you will capture your defined regex.
+
+![image](https://user-images.githubusercontent.com/70775490/207870623-75cb9c2c-3609-4ef5-8ec0-37502f005307.png)
+
 
 # 3. Special Requirements
 
