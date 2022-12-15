@@ -82,6 +82,12 @@ After another design iteration, we landed on this design, which will probably be
 
 [[/.attachments/image-200b5f80-fb5c-4423-95be-93b24704c15c.png|First design iteration image]]
 
+### 2.4.3 MVP design 
+
+We finally settled on a design which is perfect for the MVP.
+
+![image](https://user-images.githubusercontent.com/70775490/207870011-5455fb6b-504e-460e-b6a6-6e38bbc688a6.png)
+
 # 3. Special Requirements
 
 **(n/a)**
