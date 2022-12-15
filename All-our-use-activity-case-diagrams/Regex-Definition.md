@@ -86,6 +86,12 @@ After another design iteration, we landed on this design, which will probably be
 
 [[/.attachments/image-2c5497fc-0bb6-4dec-ab6b-717151fcce62.png|First design iteration of regex definition]]
 
+### 2.4.3 MVP design 
+
+We finally settled on a design which is perfect for the MVP.
+
+<img width="424" alt="image" src="https://user-images.githubusercontent.com/70775490/207870442-fb669953-9a34-4914-bf9c-e4a1cae194a6.png">
+
 # 3. Special Requirements
 
 **(n/a)**
