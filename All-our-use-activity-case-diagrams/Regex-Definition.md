@@ -2,7 +2,7 @@
 
 ## 1.1 Brief Description
 
-With this use case the user can search for specific text/values on the provided media stream. The Media Stream is either the whole screen, an application windows or a specific region which the user cut out and selected.
+With this use case the user can search for specific text/values on the provided media stream. The Media Stream is either the whole screen, an application windows or a specific region which the user cut out and selected. Which is similar to a CRUD system but adding the properties of the created capture area and what values we are searching for and updating constraints and more options.
 
 # 2. Flow of Events
 
