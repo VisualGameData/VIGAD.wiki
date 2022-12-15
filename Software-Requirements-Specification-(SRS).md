@@ -1,3 +1,30 @@
+## Table of contents
+- [Table of contents](#table-of-contents)
+- [Introduction](#1-introduction)
+    - [Purpose](#11-purpose)
+    - [Scope](#12-scope)
+    - [Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+    - [References](#14-references)
+    - [Overview](#15-overview)
+- [Overall Description](#2-overall-description)
+    - [Vision](#21-vision)
+    - [Use Case Diagram](#22-use-case-diagram)
+	- [Technology Stack](#23-technology-stack)
+- [Specific Requirements](#3-specific-requirements)
+    - [Functionality](#31-functionality)
+    - [Usability](#32-usability)
+    - [Reliability](#33-reliability)
+    - [Performance](#34-performance)
+    - [Supportability](#35-supportability)
+    - [Design Constraints](#36-design-constraints)
+    - [Online User Documentation and Help System Requirements](#37-on-line-user-documentation-and-help-system-requirements)
+    - [Purchased Components](#purchased-components)
+    - [Interfaces](#39-interfaces)
+    - [Licensing Requirements](#310-licensing-requirements)
+    - [Legal, Copyright And Other Notices](#311-legal-copyright-and-other-notices)
+    - [Applicable Standards](#312-applicable-standards)
+- [Supporting Information](#4-supporting-information)
+
 ## 1. Introduction
 
 ### 1.1 Purpose
@@ -14,10 +41,12 @@ Planned Subsystems are:
 
 * Capturing Desktop/Screen:
 The capturing of a specific part of the screen is the most important part for our project. This is also the first thing you will do with the application. With our user interface it should be easy to setup your capturing. It should be responsive and intuitive to use.
-* Data Analysis:
+* Data Processing:
 The captured data in its raw form will not be usable. Thats why we will implement a regex subsystem to filter out the garbage of the raw data. The user should then be able to define his/her own regex for an individual usage.
-
-(`tbd`)
+* Session for sharing the data:
+The user can host a session to share his captured data with other players. It should also be possible to collect the captured data from all players and summarize, e.g. to create a map from the location of all players.
+* Storing the data:
+To store the shared data we will create a database.
 
 ### 1.3 Definitions, Acronyms and Abbreviations
 
@@ -65,6 +94,7 @@ The technology we use is:
 
 Backend:
 
+- Regex definition in Typescript
 - MongoDB (`tbd`)
 
 Frontend:
@@ -79,11 +109,16 @@ IDE:
 
 Project Management:
 
-- Azure DevOps
+- Azure DevOps (first weeks)
+- Zenhub
 
 Deployment:
 
-- Azure DevOps Pipelines
+- Github
+
+Design Iterations:
+
+- Figma
 
 Testing:
 
@@ -98,29 +133,39 @@ This section will explain the different use cases, you could see in the Use Case
 Until the end of the 3. Semester we plan to implement:
 
 1. [Screen Capturing Use Case](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )
-2. [Regex Definition Use Case](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition)
-
-`tbd`
+2. [Capture Area Definition Use Case](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition)
+3. [Regex Definition Use Case](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition)
 
 <!-- - 3.1.1 -->
 
 Until the end of the 4. Semester, we want to implement:
 
-`tbd`
+1. Sessions for sharing the captured data
+2. Storing the data
 
 <!-- - 3.1.5 -->
 
 ### 3.2 Usability
 
+We want to create an intuitive User Interface with with a good overview on things the user should interact with. The app will also have a FAQ document, but it shouldn't be necessary.
+
 #### 3.2.1 No training time needed
 
+The overall workflow with the application should be very easy and every step from installation to the final usage should not require any previous experience.
+
 #### 3.2.2 Familiar Feeling
+
+The design will not be a completely new approach, so the user will feel like working in a familiar environment. This is part of our self explaining UI.
 
 ### 3.3 Reliability
 
 #### 3.3.1 Availability
 
+Once installed the app should run for itself. The planned Service for sharing the data should be available at least 95% of the time. To ensure the downtime for maintaining the server affect as few users as possible we have to figure out at which time we have the least amount of active users.
+
 #### 3.3.2 Defect Rate
+
+Our goal is that we have no loss of any data. Even at maintenance the data should not be lost.
 
 ### 3.4 Performance
 
@@ -130,13 +175,12 @@ Until the end of the 4. Semester, we want to implement:
 
 #### 3.4.2 Storage
 
+Database
 `tbd`
 
 #### 3.4.3 Desktop application performance / Response time
 
-To provide the best desktop application performance, we aim to keep the response time as low as possible. This will make the user experience much better.
-
-`tbd` more information
+To provide the best desktop application performance, we aim to keep the response time as low as possible. This will make the user experience much better. The processing of the data through regex should be very quick to ensure the viewed data is always up-to-date.
 
 ### 3.5 Supportability
 
@@ -144,27 +188,20 @@ To provide the best desktop application performance, we aim to keep the response
 
 We are going to write the code by using all the most common clean code standards. For example, we will name our variables and methods by their functionalities. This will keep the code easy to read by everyone and make further development much easier.
 
-`tbd` add more clear code standards
-
 #### 3.5.2 Testing Strategy
 
-The application will have a high test coverage and all important functionalities and edge cases should be tested. Further mistakes in the implementation will be discovered instantly, and it will be easy to locate the error.
-
-`tbd` how we will do it clearly
+We are working on a testing strategy. But its difficult to find a proper way to find a useful implementation, since we have a desktop application written with web development tools and program languages.
 
 ### 3.6 Design Constraints
 
 We are trying to provide a modern and easy to handle design for the UI as well as for the architecture of our application. To achieve that, the functionalities will be kept as modular as possible.
 
 Because we are programming a Desktop Application there were many options on how to implement it, but we decided to use Electron.js therefore we chose JavaScript/TypeScript as our programming language.
-
-`tbd`
+For the regex processing we also use typescript.
 
 ### 3.7 On-line User Documentation and Help System Requirements
 
 The usage of the desktop application should be as intuitive as possible, so it won't need any further documentation.
-
-`tbd`
 
 ### 3.8 Purchased Components
 
@@ -174,13 +211,22 @@ We don't have any purchased components yet. If there will be purchased component
 
 #### 3.9.1 User Interfaces
 
+[See our design iterations for UI](https://github.com/VisualGameData/VIGAD/wiki/Design-Interations)
+
 The User interfaces that will be implemented are:
 
-`tbd`
+Capturing:
+A view where the user can start the capturing process.
+
+Source:
+The user should select either a screen or an application as his source for the capture area.
+
+Regex:
+The user will be able to define capture areas on his selected source and then define regexes to process the data.
 
 #### 3.9.2 Hardware Interfaces
 
-(n/a)
+The Desktop Application will be runnable on any common PC or Laptop.
 
 #### 3.9.3 Software Interfaces
 
