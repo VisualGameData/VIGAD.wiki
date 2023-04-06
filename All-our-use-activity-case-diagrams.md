@@ -7,3 +7,6 @@
 5. *tbd*
 
 In the end we will have 5 use case diagrams, number 4 and 5 will be added in the second term.
+
+Overarching use case view:
+// TODO
