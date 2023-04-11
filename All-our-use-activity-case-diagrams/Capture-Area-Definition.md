@@ -21,12 +21,6 @@ The flow how to define the capture area is quite simple explained.
 
 ## 2.3 Feature Files
 
-Link to the file will come soon.
-
-<!--
-[.feature File <Name>]()
--->
-
 ```Gherkin
 Feature: Use Case Capture Area Definition
   As a user
