@@ -13,6 +13,7 @@ Will be added later...
 ## 2.2 Activity Diagram
 
 <Diagram>
+work in progress
 
 ## 2.3 Feature Files
 
@@ -33,15 +34,15 @@ Feature: Use Case <Name>
 
 ## 2.4 Mock-up
 
-<Mock-up>
+**tbd**
 
 # 3. Special Requirements
 
-## 3.1 <First Special Requirement>
+**(n/a)**
 
 # 4. Preconditions
 
-## 4.1 <Precondition One>
+**(n/a)**
 
 # 5. Postconditions
 
