@@ -2,7 +2,7 @@
 
 ## 1.1 Brief Description
 
-Will be added later...
+With this use case the user can start the process that streams data (regex settings, capture area settings, data) to a web api or configure the session they want to download the data from.
 
 # 2. Flow of Events
 
@@ -20,7 +20,7 @@ work in progress
 [.feature File <Name>]()
 
 ```Cucumber
-Feature: Use Case <Name>
+Feature: Use Case Session Management
     As a <...>
     I want to <...>
 
