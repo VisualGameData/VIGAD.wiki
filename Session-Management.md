@@ -17,8 +17,6 @@ work in progress
 
 ## 2.3 Feature Files
 
-[.feature File <Name>]()
-
 ```Cucumber
 Feature: Use Case Session Management
     As a <...>
