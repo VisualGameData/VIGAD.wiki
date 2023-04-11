@@ -51,22 +51,6 @@ Feature: Use Case Screen Capturing
     Then I click on delete
     Then the selected area disappears
 ```
-<!--
-[.feature File Screen Capturing]()
-
-```Cucumber
-Feature: Use Case Screen Capturing
-    As a <...>
-    I want to <...>
-
-  Scenario: <...>
-    Given I <...>
-    When I <...>
-    And I <...>
-    Then <...>
-    And <...>
-```
--->
 
 ## 2.4 Mock-up
 
