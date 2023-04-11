@@ -1,4 +1,4 @@
-# 1. Session Creation use-Case v. <1.0>
+# 1. Session Management use-Case v. <1.0>
 
 ## 1.1 Brief Description
 
