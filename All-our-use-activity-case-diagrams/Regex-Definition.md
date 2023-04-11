@@ -21,12 +21,6 @@ The flow how to enter a Regular Expression is quite simple explained.
 
 ## 2.3 Feature Files
 
-Link to the file will come soon.
-
-<!--
-[.feature File <Name>]()
--->
-
 ```Gherkin
 Feature: Use Case Regex Definition
   As a user
