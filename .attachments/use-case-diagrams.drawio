@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
-    <diagram name="Session-Creation-Use-Case" id="Zxh4-M7ELsiDpZrh5iAj">
-        <mxGraphModel dx="966" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+    <diagram name="Session-Management-Use-Case" id="Zxh4-M7ELsiDpZrh5iAj">
+        <mxGraphModel dx="721" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-0"/>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-1" parent="x1zE4Ia6b2f8NQzXRCIc-0"/>
