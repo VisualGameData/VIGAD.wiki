@@ -83,7 +83,7 @@ For example, did you ever play Minecraft with your friends and everybody of you 
 
 ### 2.2 Use Case Diagram
 
-![Use Case Diagram](https://cdn.discordapp.com/attachments/1027506708517490728/1034064228534997072/VIGAD_Use-Case.jpg)
+![Overall Use Case Diagram](./.attachments/VIGAD_OverallUseCase.svg)
 
 - Blue & Green: Planned till end of the 3. Semester
 - Red & Yellow: Planned till end of the 4. Semester

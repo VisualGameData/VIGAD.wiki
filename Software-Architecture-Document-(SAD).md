@@ -110,7 +110,7 @@ The backend is also written with TypeScript, because this contains all the core 
 
 For a better overview, you can see a clear overall use case here which shows how everything is setup and works with each other.
 
-![Overall Use Case Diagram](https://cdn.discordapp.com/attachments/1027506708517490728/1034064228534997072/VIGAD_Use-Case.jpg)
+![Overall Use Case Diagram](./.attachments/VIGAD_OverallUseCase.svg)
 
 ### 4.1 Use-Case Realizations
 
