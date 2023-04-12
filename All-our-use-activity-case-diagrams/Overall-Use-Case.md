@@ -2,7 +2,7 @@
 
 ## New Version
 
-![New Overall Use Case Diagram](/VIGAD.wiki/.attachments/VIGAD_OverallUseCase.svg)
+![New Overall Use Case Diagram](./.attachments/VIGAD_OverallUseCase.svg)
 
 ## Old Version
 
