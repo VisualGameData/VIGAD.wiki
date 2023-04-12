@@ -265,7 +265,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="XSJqPfIP7ZBQ0SOYpT1c" name="Regex-Definition-Use-Case">
-        <mxGraphModel dx="1324" dy="980" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="496" dy="873" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -392,7 +392,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="kgyBI-4uYPlWrrbDxszG" name="Screen-Recording-Use-Case">
-        <mxGraphModel dx="1324" dy="980" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="1255" dy="873" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="JZMeITJy0oHS3N8Q2mzx-0"/>
                 <mxCell id="JZMeITJy0oHS3N8Q2mzx-1" parent="JZMeITJy0oHS3N8Q2mzx-0"/>
@@ -483,7 +483,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Capture-Area-Definition" id="kEq0UzT-ZFQPW40SGECX">
-        <mxGraphModel dx="1324" dy="980" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="1255" dy="873" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="lt03Q60Ck7X2ZnKn-jdt-0"/>
                 <mxCell id="lt03Q60Ck7X2ZnKn-jdt-1" parent="lt03Q60Ck7X2ZnKn-jdt-0"/>
@@ -494,10 +494,10 @@
                     <mxGeometry x="320" y="40" width="280" height="800" as="geometry"/>
                 </mxCell>
                 <mxCell id="lt03Q60Ck7X2ZnKn-jdt-3" value="User Interface" style="shape=umlFrame;whiteSpace=wrap;html=1;width=100;height=30;" vertex="1" parent="lt03Q60Ck7X2ZnKn-jdt-1">
-                    <mxGeometry x="595" y="44" width="280" height="800" as="geometry"/>
+                    <mxGeometry x="600" y="40" width="280" height="800" as="geometry"/>
                 </mxCell>
                 <mxCell id="lt03Q60Ck7X2ZnKn-jdt-4" value="Adds Capture Area" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="lt03Q60Ck7X2ZnKn-jdt-1">
-                    <mxGeometry x="120" y="163" width="120" height="50" as="geometry"/>
+                    <mxGeometry x="120" y="73" width="120" height="50" as="geometry"/>
                 </mxCell>
                 <mxCell id="lt03Q60Ck7X2ZnKn-jdt-16" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;fontColor=#000000;" edge="1" parent="lt03Q60Ck7X2ZnKn-jdt-1" source="FsAZGfCG7mYDiRZ4KvUm-1" target="FsAZGfCG7mYDiRZ4KvUm-3">
                     <mxGeometry relative="1" as="geometry">
@@ -526,10 +526,13 @@
                 <mxCell id="lt03Q60Ck7X2ZnKn-jdt-20" value="configure the regex definition" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;whiteSpace=wrap;overflow=hidden;rotatable=0;fontColor=#000000;" vertex="1" parent="lt03Q60Ck7X2ZnKn-jdt-19">
                     <mxGeometry y="30" width="160" height="40" as="geometry"/>
                 </mxCell>
-                <mxCell id="V8f0Xi1HtuiktOduQuJ4-6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="lt03Q60Ck7X2ZnKn-jdt-1" target="FsAZGfCG7mYDiRZ4KvUm-0">
+                <mxCell id="V8f0Xi1HtuiktOduQuJ4-6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;" edge="1" parent="lt03Q60Ck7X2ZnKn-jdt-1" source="lt03Q60Ck7X2ZnKn-jdt-4" target="FsAZGfCG7mYDiRZ4KvUm-0">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="190" y="176" as="targetPoint"/>
                         <mxPoint x="240" y="188" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="180" y="188"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="FsAZGfCG7mYDiRZ4KvUm-0" value="Adds new Capture Area Object" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="lt03Q60Ck7X2ZnKn-jdt-1">
