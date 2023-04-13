@@ -12,6 +12,8 @@ With this use case the user can start the process that streams data (regex setti
 
 ## 2.2 Activity Diagram
 
+![Create Session Use Case Diagram](./.attachments/Create-Session-Use-Case-Diagram.svg)
+
 <Diagram>
 work in progress
 

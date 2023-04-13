@@ -1,0 +1,529 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1"
+    width="1121px" height="652px" viewBox="-0.5 -0.5 1121 652"
+    content="&lt;mxfile&gt;&lt;diagram name=&quot;Session-Management-Use-Case&quot; id=&quot;Zxh4-M7ELsiDpZrh5iAj&quot;&gt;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&lt;/diagram&gt;&lt;diagram id=&quot;Up0OQ856XEwTuLdyATIo&quot; name=&quot;MVC-Overview&quot;&gt;tZJdC8IgFIZ/jZfB0j7WZW19QATFol3btM1wO8OMrX59LbdKuqigQEQe38N7zquIeGk5VTRPFsC4RNhhJSI+wrjrdK57BU4GuP2uAbESzKD2AwTizGvo1PQoGD9YQg0gtchtGEGW8UhbjCoFhS3bgbRdcxrzFxBEVL7SUDCd1FPg/oPPuIiTxrndG5iblDbiepJDQhkUT4iMkTNE1fndIp4C0F8U2MVp6XFZvUqT+NDdbN3lNJSa7PHIX80n61HLtDn5s8s9T8Uz/dNuiHfVf5DTTWd9VzK+AA==&lt;/diagram&gt;&lt;diagram id=&quot;PJoe5BcV4LraKUaOWj_1&quot; name=&quot;Architectual-UML-Diagram&quot;&gt;7ZxRb5s6FMc/TaTdh0ZgCITHpl03TZtULVfb7aMLDlglODJOk+zTzwY7ARy10NDblLqq2vgAxvj8/LePOe3IuVpuv1C4Sn6QCKUjYEXbkXM9AmAaBPynMOykwZ+UhpjiqDTZB8Mc/0HSaEnrGkcor53ICEkZXtWNIckyFLKaDVJKNvXTFiSt33UFY6QZ5iFMdetvHLFEPgXwD/avCMeJurPtyQdeQnWyfJI8gRHZVEzO55F1ORKfn/t2righrMMF9YuX2yuUCq+oHr+7gD92a/Tr97fHePctvf5O0eqibObNK99l358UZezNWwPK1jzCdC39LX3FdgoA7raV+CjIQXTkzBYkY3N53OblfAVDnMX/kpUw8HvPGLxXrHiyvGfEkYZbkmOGScZNKVrwI7OELVNZZcs+kn35iChD2wquL+uzZv99QWSJGN3xshy7TiBR3hxGgudKW1IZBb4avVCOvnhf10lO5ddKv74uFo6GxS8cw0hjg3d7w3M5o+QBXZGUcFSuM5IhQQxO04YJpjgWvg+5hwuqhBMxl51LeWCJo0jcZrZJMENzzpi454ZrLLdRss4iJJ7Aeme0HIHFed+suEZC2kAhKwfS2ZIRV6lHjZGjkLxvSiYaJTeUQ4AyIyr98zM4jfGMxnRgRDEhGZko6agwYh9btYB3rjH+a1MSDIkSzsXHxGRqMOkiJh8Vk0DD5Oc6EwaMNmbN0gmh5wka4JpFbQFUAJqTNeXeMwx1Z6jNbKXi7SFBZGsQ/UQx73HD0At06IMypG/yfidxLp47gYz/iiCDohJhWghHioKY6lgixCrCiwUqXAmsEK7Ymgordy7vD8NfB/4a+HnHVlJq1hgSf/pu8jwR76X4Ewk3UVRKmUUWwlRUCB8hTuF9KkjLQ4qQwBEWZMLVKuVcFOtofrCYUg2InUAE3uRjkqjvVe9JLK7W5E0yVwohDENCIx728c9UzsIRWuCsCOrE2Z9QhJnE9l50+DpH9B8DZxc4XRULPAUnGCCc+ha5Bs5p+xL+kPYlFAGSEt/XKRnkixRb3wufwfDBvEjpnx9lGpLImD3yLpCoaFDlbinvVyBxlW1Ie5+2vkd+SwlfZ+fF6sfoTK8IDXDPAegxn4YNn7IuRYIiL92nJHzgPoxgnhQOFRDx4zdYtLRwLy/J5Egb1GFDW8z+E2eNJ7J0VzlyvVUViMKuUrhFFPM+FdzJO/D+lRU5E2W4Kwz2vnyoryjtqqVmjd2QLEPZJ86TMz+KahmbvYNbXWertThFKY+4H+s5ocfYPL01zZbdElxsPal5W8WlauK2rLFV+Wq0rexUWccJQ6dbC8eWGxy+6sH2VPWpaiKDNEas3ybKkb736tnrRYsssv71wpkEFcXgo9x1TlENvyYa9hkohlrulYgZaXl64O53FZS02GcnLeBpaVERi5GWirS0SB7rX1rcCWhIS3CKtID3Ky2+kRbx+todO15l4DaWBNOxd1ZCY0/qyvKMFBqd4TrTYmulf53xe4t5PD6izy/maasytpEZITOBkJmGtgTjaWXkgjfXFhAYban0TittaZGz2pu2VAKaqdeQBNd/iSYc5AqcJlc9i8vUiEuHcet4ncbtGygLb+HYsUx4pLqnlbToec7/h7ScHs8cRIUvnxuxlvvWytI6OpoaZQHA7bYieANlcR1/HEy1hZVrli1P/hm5pWnLV5hFKTpkXKUkxuEFg/lDXiAZQ5VhVeZcFe8WxYGQxGWe1QhcjYosQEq2eAkZGh2ysXgxTMrLy8StfJeFZfkTu49MJlY7tdinSFg14oMj7y7BmacJFle1+Ochamgd/oeL8/kv&lt;/diagram&gt;&lt;diagram id=&quot;81QV_xjAQ7siXquUv9hW&quot; name=&quot;Class Diagram&quot;&gt;7Zhtb5swEMc/DdL2olOAQtqXhXStpkSqlm197YIDVg1HzaVJ+ul3BpOEkGppt1VJFMmK8J/zw/l+vpyw3DCb3yhWpCOIubScXjy33IHlOBeXl/SrhYUR+l4tJErEtWSvhLF44UbsGXUqYl62DBFAoijaYgR5ziNsaUwpmLXNJiDbqxYs4R1hHDHZVe9FjKnxwumv9FsukrRZ2faNwxlrjI0nZcpimK1J7rXVu7L085+aGyoAfMOA9uBsHnKpo9Kc+OPT/fzXN/92FA7PEixk8PI0Pau3+fU/r7I8T8Vz/MjdmCg8Mzk1of1ZcmVCg4sm3uVMZJLl1AsmkOPYvLGpz6RIcnqOaOc00g2euUJBqFyZFwgFqVEqZDxkC5hq/0pk0WPTC1JQ4oWmZdLMSa8VGuodv2Ux1iNJJm8CxUuyuWsOzd6QRmzeMhyyEo0QgZSsKMXD0o2MqUTkASBCZox2jImJnXabz9eux/titBmvGw4ZR7WgfpM8TMxM6nA805+tLqLtGy1du4QXvrn/5u4ny5n/Cikaa6j6Z1DaHSgth6LRmwiu85ReAxcF71BK548VPQoeeQgSCMdBDjW2QsoNqSFX8gm+ym1ZsEjkybCyGZyvlO/mZLUENHYiqzSWijjmuWYOkCGrAdM0FSByrI7eC6iR72Hvi2d5tPGQ+vaqT02bKwwhJ1+YqPDjRO+Ma4K3gNn7KAYb6PzdmHMOhjlnC3MbeElRYVPj1fzt2e9iKyNKJF/B9EOzNjizO8C5XeDcLXBJ9sDlHZQCBej5VW27Ad3+c+U5O+ayQ8HKfSWV0XZTiD/pNPb5lNH2gLyGsuPJaOcd9MaLEnl2Ku72uLhzG/CPt7rzTtXdG3Ph+UdBeLTVnX+q7vaAq6Or7vqn6u4wMtoBVnfVqB0+cJrZ174zu9e/AQ==&lt;/diagram&gt;&lt;diagram id=&quot;XSJqPfIP7ZBQ0SOYpT1c&quot; name=&quot;Regex-Definition-Use-Case&quot;&gt;5Vttc6M2EP41nmk/JMM7+OPFl1zvw7Wd8/Su128KCNAEIyrk2O6vr2QkgySc8wu24ySZxGglhNh9ntXugkfuZLb8RECVf8EJLEaOlSxH7seR49jh2GcfXLISEiuwGklGUCJkrWCK/oNyoJDOUQJrZSDFuKCoUoUxLksYU0UGCMELdViKC/WqFcigIZjGoDCl31FC80YaOWEr/w2iLJdXtoNx0/MI4qeM4Hkprjdy3HT903TPgJxL3GidgwQvOiL3fuROCMa0OZotJ7DgypVqa8572NK7WTeBJd3phKA54xkUc3Hv01VN4Uwsj66kSthKK344nxUPBMzY4d0iRxROKxBz+YJBgclyOitYy2aH5lrE8p4hoXDZEYm1fYJ4BilZsSGi15V6EkDyRHPRGsWJhCzvGCSwhBAIIGSbqVtlsAOhjy26CQ3d/FVDwiSfSwpJyu/7eC3JW7HZklmHvAnXGkaDG01cQoN8qKbBSYHip5rJcLlWZDWn7PMBQcZQXZlrHsFEKuplPQISCz/icdWluKQTXGCynsq11j9cjoqiI+fUjLm8pgQ/QaVHnDGAEWwNxpFphM2QrhG8IWzgGjYwFA0T5v1EExOa4wyXoLhvpV1F89tGzFV+KFBWMtkjphTPWAcskw/c9/JJKlg2EmGT6EUVM82S1d9MaN36svmDN2Xj41JprURrq2lqPCcxVEFIAcmgGOaIDYrf+IsGJLAAFD2r20KfOcSpf2JU0o7hPdXwG38mp2gWJc7SjLpZxm529g0733M3xbn2FWbzAnDPdb+sCKxrxNn3XtjmWOekm7mhvmK6KWRruXcU3XyTbq59Gbp5p6ObvCXFzkFBBRnWsanUfPDvnMdzd5wZEf/tioKMf6L6GyhQwojKMC7mYUtopmqGmITN8exxXv+crBdhoWertrDHPSy0eiOP41nomoFHiY/jIRD8K2BKr5CWEq8KLb0daSlMemPdRmNLTHQkVQPNSbu6891C1XYiORCnaQ2PprMZJa1YAnpKxFBcXQQucIloJ9ZirR9iwfy4PYk3jodYtCfEbAUVN641CNq88LA4jJkGrDrDKj6gfuE6gXYdS0m/2UEz40mh7BlQnuYMYI71HZASlRk7+sJiQF4CebMxYDB2LhcDumYo/opjwP1Srn7vYQ3gPTzTe5wrTQv1NE0vfgzkHkJfRaUdaNU5PZ6NrJfGq+7kEFdhJisTwOsyU8B0+d7zRv+sPsMsNr46n7EbjwOTx/65yi0aX8bj0+V/0bZddp3INeThudw73GvPWd6Uc+ybhzcaM/LwX/6oKOKs+lXO8khk37SCMUr5jS9ySLh/NMdQlmVaKSqTt5HEu2NtY+xL4r0e00ZDmNYssVxREm+/kqxMWkfJyoId/XGb+IdhGKmxyDCZWaCViVwdOT+tA2xJ8TzduzRKOVdBwTMrUK++oCAh2A3sN3Dsh+ChcD8Yur67N3T9KHAGwarvqxALxmzyMGRRuRW4DHB7AndYvJlZ//rxD79OiWm+PiIiJKGmG30z0YgexW9KPWeJRq4g89et1TyROHH52evJ7s/1VMjRELHrU6F9s3tHyz5kSXvbjqWP197VOTq79/tC46sD4xDlqSGK21HPXnQmAIeuBuDwwBjJmMjeLUY6BHxm8C7y47s5Q00pdiELJDxXBuyvwDGgqO1he1a7Zb3V3SoIQ9VnjMNb39yv/J79KvCP369kPfKqXcQpQk8J3y7dZYBwcrpr+1VgaZYerorlm489JznGNWceStm/EnLKylIW4i8TPcIU8+rHA0ib+LIhag0Zz/LNXG+Wsbbtqz60r0rs9vF1gPjSN6P86+OrtqXbg/DV7eHrrq83DBxf+js+PTqEr7vkF0WBqlqzs3wvmRuRAgpN9mxYtb9lh2BVoLLK7yk09pHKHYBUk+fgHzD/mi3KeDErnez3ifP5pkfTzcvfmrYv8lq8/prbCd/pZs322wgNYtvvfLj3/wM=&lt;/diagram&gt;&lt;diagram id=&quot;kgyBI-4uYPlWrrbDxszG&quot; name=&quot;Screen-Recording-Use-Case&quot;&gt;7VtbV6M6FP41POqiQLF9VKszzjiO59RZHs/LrAgpRIEwIbWtv34SyC7XXpzaTmvrcinZkJBkf9++hEQzz8PxJ4Zi/xt1caAZujvWzJ5mGJ1uV/yVgokSnLQzgceIm4n0XNAnrzgTtkA6JC5OlCwTcUoDTuKy0KFRhB1ekiHG6Kj82IAGbkkQIw/XBH0HBXXpPXG5r0ZhnOTyz5h4Pry5ZasBPyLn2WN0GKn3aYY5SH+y2yGCttRAEx+5dFQQmReafqrJ60W/5jmjlL+hQrlyOD7HgVQaKOTL/9/w1d2XiU4/982bzj9G+Do+yrp5uea3TKeb4Yhvsjf35t2DPbxBT/enIXO+t379oB3ozQsKhgoO/UnCcag0xieAEqG8WF4Ow+CSoVBcno18wnE/Ro6UjwQ3hMznYSBKLXG55DihB5hxPC4g8s/GXZ2DT5iGmLOJKKvGTYCjoquliqMc+0ZHyfwC7ju6EiLFN2/a9Ep6EnWVqtaraaOm6R8JZkJyFXHMBlKLq+scJrElJkvcgOkz9e3Fgw163TM8mHXm40D4l0QzbBRKvUaPSZzqTb8nkbTcxmXfYRhHNaCkTgC7AIL5GEHMUU7QkrAY0Iif04CytClTT3+knARBQS79iiPlCWf0GZfuqBpbCrBWxeAAmAoAmz5SBFh7t/Fl1fBVgw12RSCiipRxn3o0QsFFLi3CRuqLiKjlNCBeJGSPlHMaihs4ck9lGCQbiQU4U4lCWGcuYARO2OQ/IdSP21B8kEUo9Mal0kSV3ga0hA6ZgxczUc7GOuHIcIA4eSlHfU3gWv3N1V7cUiJmKmcEUEAxwqiaUo6Yh7mqtQLaG5A/nZBt549hNxDIDrgymZpMCADS9q+hjI7PcvtZENme/H8lonIdzHfWjBhJ1lL2RN2q+zR8HCaLLfrHMdXg/KvALNjqplgAqu2oqYZUrwC1iK5mrZGy0gEe8PUY73c2wkC3zPTMs9b6Zsy1guSRfmx02qpz22PCjW6ZKdYmTPisPsE76WCQ4D32GJ0ajSc4WSuPOY13ksRGd6Mk1o91E1YFFWGODH3bON2CjAM4Da7uwOm/x+nujDRdy6O5QzK+PBOtMgvNhgCvMRnf8QgPgpYmGMHizgFGy8Oo1TX2E0f17wWrxRdrSAxmgS9f7Smt9eRLPzNWe/CY8MIikSg9qM7L67ySLKxrhUhfNjnZu7UkCz6jAhOry6aHtSQBi/rHnwNt109bCN4OtK3nGnaZthaYuL+Ra6g+nVS6VF3SyPS955ak4bOhUFUxHdHPUcyHjETeIaacPdkNqUnlQ7QJFPnoMeUOfCl8b+f03vGhWXc03/sX3tP45mv74sn5eX/ds6+OOmpT0R75GavqZ6C8p+HhPFQ02PTEp6PUkOu3DL8QfFgmWI4AsLeoElJ8QJPeCKgdXiX4c8s8j1oLDfPeJQAnEPBv0jCX+ySQgyaFN8byXcn7j/6tM6HI/94DXtCN6qacdXUjtULZ1O+fp61nTz08IBEWsh7iSPy7po5gKD181pkz04v3WFrLbrLccUf7IVKnTW2+nMfIhQ7a3jcHbVSWI9on5iFzmoGKAv+yxS9p0E8ZlgY9NfCk0aQnIxIGKMKKJcDS4r4bB8vTGQ3MDInrpux1fBK412hChxK+CUfOM5TOfMrIq2gZAb8Tmdcp2qaHMvIn+rKm4hjDiXjmFjiWi65RwlVTjqwlXBdTD8ziuUODAMUJeUzHljZV8mS5qzLnu56ZzkrN4uWM+y6j8R3Qe5t9WI1wet2HQZRc9GHw3I76sPrm03TDjz6MxR/uSyo5U1IJpYlhylOOTJPW0hOqqdJKqIuX3VoZVBHNKFfAixItz7pEhF4k8q7TbXE9K5f8q/RizQjSqGhyEKSO1BeNpa6UUS6Cv5wgy+emc43S2oE73fywHE53PNZq1YOt7ARd1ap/lJOSlc3wu3gwLq21xNFhiDvyA97mxW8=&lt;/diagram&gt;&lt;diagram name=&quot;Capture-Area-Definition&quot; id=&quot;kEq0UzT-ZFQPW40SGECX&quot;&gt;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&lt;/diagram&gt;&lt;diagram id=&quot;UwJ85kSKk0kLLdtu9GE5&quot; name=&quot;SRS&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;"
+    style="background-color: rgb(255, 255, 255);">
+    <defs />
+    <g>
+        <path d="M 280 0 L 340 0 L 340 15 L 330 30 L 280 30 Z" fill="rgb(255, 255, 255)"
+            stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 340 0 L 560 0 L 560 600 L 280 600 L 280 30" fill="none" stroke="rgb(0, 0, 0)"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 15px; margin-left: 281px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                System</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="310" y="18" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">System</text>
+            </switch>
+        </g>
+        <path d="M 560 300 L 486.37 300" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 481.12 300 L 488.12 296.5 L 486.37 300 L 488.12 303.5 Z" fill="rgb(0, 0, 0)"
+            stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 560 0 L 660 0 L 660 15 L 650 30 L 560 30 Z" fill="rgb(255, 255, 255)"
+            stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 660 0 L 840 0 L 840 600 L 560 600 L 560 30" fill="none" stroke="rgb(0, 0, 0)"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 15px; margin-left: 561px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">User
+                                Interface</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="610" y="18" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">User Interface</text>
+            </switch>
+        </g>
+        <rect x="60" y="40" width="140" height="40" rx="16" ry="16" fill="#ffffc0" stroke="#ff0000"
+            pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 60px; margin-left: 61px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Opens
+                                Session Management Tab</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="130" y="64" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Opens Session Managemen...</text>
+            </switch>
+        </g>
+        <path d="M 130 80 L 130 157.76" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 125.5 149.88 L 130 158.88 L 134.5 149.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <rect x="60" y="160" width="140" height="40" rx="16" ry="16" fill="#ffffc0" stroke="#ff0000"
+            pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 180px; margin-left: 61px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Select
+                                content to share (data, regex settings)</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="130" y="184" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Select content to share...</text>
+            </switch>
+        </g>
+        <path d="M 490 180 L 637.76 180" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 629.88 184.5 L 638.88 180 L 629.88 175.5" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe flex-end; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 177px; margin-left: 552px;">
+                        <div
+                            data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: left;">
+                            <div
+                                style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                no</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="552" y="177" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px">
+                    no</text>
+            </switch>
+        </g>
+        <rect x="640" y="160" width="120" height="40" rx="16" ry="16" fill="#ffffc0"
+            stroke="#ff0000" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 180px; margin-left: 641px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Show
+                                Warning Message</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="700" y="184" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Show Warning Message</text>
+            </switch>
+        </g>
+        <rect x="60" y="580" width="140" height="40" rx="16" ry="16" fill="#ffffc0" stroke="#ff0000"
+            pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 600px; margin-left: 61px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Start
+                                Sharing</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="130" y="604" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Start Sharing</text>
+            </switch>
+        </g>
+        <path d="M 0 0 L 60 0 L 60 15 L 50 30 L 0 30 Z" fill="rgb(255, 255, 255)"
+            stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 60 0 L 280 0 L 280 650 L 0 650 L 0 30" fill="none" stroke="rgb(0, 0, 0)"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 58px; height: 1px; padding-top: 15px; margin-left: 1px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                User</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="30" y="19" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">User</text>
+            </switch>
+        </g>
+        <ellipse cx="970" cy="255" rx="11" ry="11" fill="#000000" stroke="#ff0000"
+            pointer-events="all" />
+        <ellipse cx="970" cy="255" rx="15" ry="15" fill="none" stroke="#ff0000" pointer-events="all" />
+        <path d="M 129.58 200 L 129.58 277.76" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 125.08 269.88 L 129.58 278.88 L 134.08 269.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <rect x="360" y="40" width="120" height="40" rx="16" ry="16" fill="#ffffc0" stroke="#ff0000"
+            pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 60px; margin-left: 361px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Start
+                                Upload interval</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="420" y="64" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Start Upload interval</text>
+            </switch>
+        </g>
+        <path
+            d="M 200 600 L 270 600.03 Q 280 600.03 280 590.03 L 280 70.03 Q 280 60.03 290 60.03 L 357.76 60"
+            fill="none" stroke="#ff0000" stroke-miterlimit="10" pointer-events="stroke" />
+        <path d="M 349.88 64.5 L 358.88 60 L 349.88 55.5" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <rect x="360" y="280" width="120" height="40" rx="16" ry="16" fill="#ffffc0"
+            stroke="#ff0000" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 300px; margin-left: 361px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Push
+                                data to Web API</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="420" y="304" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Push data to Web API</text>
+            </switch>
+        </g>
+        <path d="M 420 140 L 490 180 L 420 220 L 350 180 Z" fill="#ffffc0" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 180px; margin-left: 351px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <font color="#000000">Does data exist ?</font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="420" y="184" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Does data exist ?</text>
+            </switch>
+        </g>
+        <path d="M 420 220 L 420 277.76" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 415.5 269.88 L 420 278.88 L 424.5 269.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 237px; margin-left: 432px;">
+                        <div
+                            data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: left;">
+                            <div
+                                style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                yes</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="432" y="248" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px">
+                    yes</text>
+            </switch>
+        </g>
+        <path d="M 420 80 L 420 137.76" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 415.5 129.88 L 420 138.88 L 424.5 129.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 840 0 L 940 0 L 940 15 L 930 30 L 840 30 Z" fill="rgb(255, 255, 255)"
+            stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 940 0 L 1120 0 L 1120 600 L 840 600 L 840 30" fill="none" stroke="rgb(0, 0, 0)"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 98px; height: 1px; padding-top: 15px; margin-left: 841px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Web
+                                API</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="890" y="18" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Web API</text>
+            </switch>
+        </g>
+        <rect x="910" y="40" width="120" height="40" rx="16" ry="16" fill="#ffffc0" stroke="#ff0000"
+            pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 60px; margin-left: 911px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Validate
+                                Session</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="970" y="64" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Validate Session</text>
+            </switch>
+        </g>
+        <rect x="60" y="280" width="140" height="40" rx="16" ry="16" fill="#ffffc0" stroke="#ff0000"
+            pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 300px; margin-left: 61px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Insert
+                                Key (?)</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="130" y="304" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Insert Key (?)</text>
+            </switch>
+        </g>
+        <path d="M 129.71 320 L 129.72 340.03 Q 129.72 350.03 129.82 360.03 L 129.98 377.76"
+            fill="none" stroke="#ff0000" stroke-miterlimit="10" pointer-events="stroke" />
+        <path d="M 125.41 369.92 L 129.99 378.88 L 134.41 369.84" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 130 380 L 200 420 L 130 460 L 60 420 Z" fill="#ffffc0" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 420px; margin-left: 61px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">
+                                <font color="#000000">Does Key exist ?</font>
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="130" y="424" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Does Key exist ?</text>
+            </switch>
+        </g>
+        <rect x="350" y="470" width="140" height="40" rx="16" ry="16" fill="#ffffc0"
+            stroke="#ff0000" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 138px; height: 1px; padding-top: 490px; margin-left: 351px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Generate
+                                Key</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="420" y="494" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Generate Key</text>
+            </switch>
+        </g>
+        <path
+            d="M 60 420 L 30 420.03 Q 20 420.03 20 430.03 L 20 590.03 Q 20 600.03 30 600.03 L 57.76 600"
+            fill="none" stroke="#ff0000" stroke-miterlimit="10" pointer-events="stroke" />
+        <path d="M 49.89 604.51 L 58.88 600 L 49.88 595.51" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 507px; margin-left: 30px;">
+                        <div
+                            data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                yes</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="30" y="507" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px"
+                    text-anchor="middle">yes</text>
+            </switch>
+        </g>
+        <path d="M 420 510 L 420 535 Q 420 545 410 545 L 140 545 Q 130 545 130 555 L 130 577.76"
+            fill="none" stroke="#ff0000" stroke-miterlimit="10" pointer-events="stroke" />
+        <path d="M 125.5 569.88 L 130 578.88 L 134.5 569.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 200 420 L 410 420.03 Q 420 420.03 420 430.03 L 420 467.76" fill="none"
+            stroke="#ff0000" stroke-miterlimit="10" pointer-events="stroke" />
+        <path d="M 415.5 459.88 L 420 468.88 L 424.5 459.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 397px; margin-left: 268px;">
+                        <div
+                            data-drawio-colors="color: rgb(0, 0, 0); background-color: rgb(255, 255, 255); "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 11px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; background-color: rgb(255, 255, 255); white-space: nowrap;">
+                                no</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="268" y="397" fill="rgb(0, 0, 0)" font-family="Helvetica" font-size="11px"
+                    text-anchor="middle">no</text>
+            </switch>
+        </g>
+        <rect x="640" y="470" width="120" height="40" rx="16" ry="16" fill="#ffffc0"
+            stroke="#ff0000" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 490px; margin-left: 641px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Display
+                                Key to User</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="700" y="494" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Display Key to User</text>
+            </switch>
+        </g>
+        <path d="M 490 490 L 637.76 490" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 629.88 494.5 L 638.88 490 L 629.88 485.5" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <path
+            d="M 480 300 L 840 300.03 Q 850 300.03 850 290.03 L 850 70.03 Q 850 60.03 860 60.03 L 907.76 60"
+            fill="none" stroke="#ff0000" stroke-miterlimit="10" pointer-events="stroke" />
+        <path d="M 899.88 64.51 L 908.88 60 L 899.88 55.51" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <rect x="910" y="140" width="120" height="40" rx="16" ry="16" fill="#ffffc0"
+            stroke="#ff0000" pointer-events="all" />
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%"
+                    requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"
+                    style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml"
+                        style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 160px; margin-left: 911px;">
+                        <div data-drawio-colors="color: #000000; "
+                            style="box-sizing: border-box; font-size: 0px; text-align: center;">
+                            <div
+                                style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; white-space: normal; overflow-wrap: normal;">Push
+                                data to RedisDB</div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="970" y="164" fill="#000000" font-family="Helvetica" font-size="12px"
+                    text-anchor="middle">Push data to RedisDB</text>
+            </switch>
+        </g>
+        <path d="M 969.71 80 L 969.71 137.76" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 965.21 129.88 L 969.71 138.88 L 974.21 129.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+        <path d="M 969.8 180 L 969.8 237.76" fill="none" stroke="#ff0000" stroke-miterlimit="10"
+            pointer-events="stroke" />
+        <path d="M 965.3 229.88 L 969.8 238.88 L 974.3 229.88" fill="none" stroke="#ff0000"
+            stroke-miterlimit="10" pointer-events="all" />
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" />
+        <a transform="translate(0,-5)"
+            xlink:href="https://www.diagrams.net/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">Text is not SVG - cannot
+                display</text>
+        </a>
+    </switch>
+</svg>
