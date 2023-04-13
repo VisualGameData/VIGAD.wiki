@@ -21,8 +21,8 @@ work in progress
 
 ```Cucumber
 Feature: Use Case Create Session
-    As a <...>
-    I want to <...>
+    As a user
+    I want to be able to share the data and the regex settings from my capture groups and the data which is gathered from the systems so other people could access those.
 
   Scenario: <...>
     Given I <...>
