@@ -13,7 +13,6 @@ Overarching use case view iterations:
 
 | Use Case  | Documentation | Coding | Testing | Total | FP |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Use Case Name  | xh  | xh  | n.a.  | xh  | ? |
 | [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | 2.5h  | 7h  | n.a.  | xh  | ? |
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | 3h  | 13h  | n.a.  | xh  | ? |
 | [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | 4.5h  | 20h  | n.a.  | xh  | ? |
