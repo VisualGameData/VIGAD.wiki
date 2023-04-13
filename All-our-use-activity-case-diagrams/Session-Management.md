@@ -8,14 +8,15 @@ With this use case the user can start the process that streams data (regex setti
 
 ## 2.1 Basic Flow
 
-<Description>
+The flow how to create a Session is quite simple for the user.
+
+1. You have to open the sessions tab
+2. In there you can decide what data to share (collected data, regex settings)
+3. Additionally there is a Key and can also be regenerated to acces those data via the Web API.
 
 ## 2.2 Activity Diagram
 
 ![Create Session Use Case Diagram](./.attachments/Create-Session-Use-Case-Diagram.svg)
-
-<Diagram>
-work in progress
 
 ## 2.3 Feature Files
 
@@ -24,12 +25,15 @@ Feature: Use Case Create Session
     As a user
     I want to be able to share the data and the regex settings from my capture groups and the data which is gathered from the systems so other people could access those.
 
-  Scenario: <...>
-    Given I <...>
-    When I <...>
-    And I <...>
-    Then <...>
-    And <...>
+  Scenario: There is no session open
+    Given that the user didn't setup the session
+    When I click a button to see the session settings its not setup
+
+  Scenario: I want to share data which the system collects
+    Given I have a setup capture areas which have regex defined to gather informations
+    When I open the sessions menu
+    Then I can decide what to share (data, regex settings)
+    And I can generate a Key for accessin the session for the data
 ```
 
 ## 2.4 Mock-up
