@@ -1,4 +1,4 @@
-# 1. Session Management use-Case v. <1.0>
+# 1. Create Session use-Case v. <1.0>
 
 ## 1.1 Brief Description
 
@@ -20,7 +20,7 @@ work in progress
 ## 2.3 Feature Files
 
 ```Cucumber
-Feature: Use Case Session Management
+Feature: Use Case Create Session
     As a <...>
     I want to <...>
 
