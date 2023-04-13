@@ -22,6 +22,8 @@ In the end we will have 5 use case diagrams, number 4 and 5 will be added in the
 
 ## Initial Idea
 
+![Use Case Diagram](https://cdn.discordapp.com/attachments/1027506708517490728/1034064228534997072/VIGAD_Use-Case.jpg)
+
 ## Redefinition
 
 ![Overall Use Case Diagram](./.attachments/VIGAD_OverallUseCase.svg)
