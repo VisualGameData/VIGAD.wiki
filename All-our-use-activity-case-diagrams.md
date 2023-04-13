@@ -11,6 +11,8 @@ In the end we will have 5 use case diagrams, number 4 and 5 will be added in the
 Overarching use case view iterations:
 // TODO
 
+# Time for Use Case Spend
+
 | Use Case  | Documentation | Coding | Testing | Total | FP |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | 2.5h  | 7h  | n.a.  | xh  | ? |
