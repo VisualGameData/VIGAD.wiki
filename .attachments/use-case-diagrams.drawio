@@ -1,14 +1,11 @@
 <mxfile host="65bd71144e">
     <diagram name="Create-Session-Use-Case-Diagram" id="Zxh4-M7ELsiDpZrh5iAj">
-        <mxGraphModel dx="1025" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="708" dy="505" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-0"/>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-1" parent="x1zE4Ia6b2f8NQzXRCIc-0"/>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-2" value="System" style="shape=umlFrame;whiteSpace=wrap;html=1;" parent="x1zE4Ia6b2f8NQzXRCIc-1" vertex="1">
                     <mxGeometry x="330" y="40" width="280" height="650" as="geometry"/>
-                </mxCell>
-                <mxCell id="26" value="" style="edgeStyle=none;html=1;" parent="x1zE4Ia6b2f8NQzXRCIc-1" source="x1zE4Ia6b2f8NQzXRCIc-3" target="4" edge="1">
-                    <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-3" value="User Interface" style="shape=umlFrame;whiteSpace=wrap;html=1;width=100;height=30;" parent="x1zE4Ia6b2f8NQzXRCIc-1" vertex="1">
                     <mxGeometry x="610" y="40" width="280" height="650" as="geometry"/>
