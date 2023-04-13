@@ -24,3 +24,4 @@ In the end we will have 5 use case diagrams, number 4 and 5 will be added in the
 
 ## Redefinition
 
+![Overall Use Case Diagram](./.attachments/VIGAD_OverallUseCase.svg)
