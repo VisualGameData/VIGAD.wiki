@@ -1,4 +1,4 @@
-# 1. Create Session use-Case v. <1.0>
+# 1. Create Session use-Case v. 1.0
 
 ## 1.1 Brief Description
 
