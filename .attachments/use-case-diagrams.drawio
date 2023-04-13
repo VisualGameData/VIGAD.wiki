@@ -22,7 +22,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-6" value="Select content to share (data, regex settings)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" parent="x1zE4Ia6b2f8NQzXRCIc-1" vertex="1">
-                    <mxGeometry x="110" y="200" width="140" height="40" as="geometry"/>
+                    <mxGeometry x="110" y="190" width="140" height="60" as="geometry"/>
                 </mxCell>
                 <mxCell id="x1zE4Ia6b2f8NQzXRCIc-9" value="no" style="edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="x1zE4Ia6b2f8NQzXRCIc-1" source="5" target="x1zE4Ia6b2f8NQzXRCIc-11" edge="1">
                     <mxGeometry x="-0.2" relative="1" as="geometry">
@@ -45,7 +45,11 @@
                 <mxCell id="1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="x1zE4Ia6b2f8NQzXRCIc-1" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="179.58" y="320" as="targetPoint"/>
-                        <mxPoint x="179.58" y="240" as="sourcePoint"/>
+                        <mxPoint x="180" y="250" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="180" y="285"/>
+                            <mxPoint x="180" y="285"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="2" value="Start Upload interval" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" parent="x1zE4Ia6b2f8NQzXRCIc-1" vertex="1">
@@ -56,6 +60,10 @@
                         <mxPoint x="702" y="230" as="targetPoint"/>
                         <mxPoint as="offset"/>
                         <mxPoint x="520" y="230" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="350" y="640"/>
+                            <mxPoint x="350" y="100"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="4" value="Push data to Web API" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" parent="x1zE4Ia6b2f8NQzXRCIc-1" vertex="1">
@@ -118,7 +126,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="22" value="no" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="x1zE4Ia6b2f8NQzXRCIc-1" source="13" target="17" edge="1">
-                    <mxGeometry x="-0.5" y="20" relative="1" as="geometry">
+                    <mxGeometry x="-0.5556" relative="1" as="geometry">
                         <mxPoint x="180" y="540" as="targetPoint"/>
                         <mxPoint x="190" y="590" as="sourcePoint"/>
                         <mxPoint as="offset"/>
