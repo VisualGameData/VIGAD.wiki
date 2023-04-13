@@ -13,8 +13,8 @@ Overarching use case view iterations:
 
 | Use Case  | Documentation | Coding | Testing | Total | FP |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Use Case Name  | xh  | xh  | xh  | xh  | ? |
-| [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | xh  | xh  | xh  | xh  | ? |
-| [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | xh  | xh  | xh  | xh  | ? |
-| [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | xh  | xh  | xh  | xh  | ? |
+| Use Case Name  | xh  | xh  | n.a.  | xh  | ? |
+| [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | xh  | xh  | n.a.  | xh  | ? |
+| [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | xh  | xh  | n.a.  | xh  | ? |
+| [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | xh  | xh  | n.a.  | xh  | ? |
 | [Session Management](https://github.com/VisualGameData/VIGAD/wiki/Session-Management)  | tbd  | tbd | tbd | tbd | tbd |
