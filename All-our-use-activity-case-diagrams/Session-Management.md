@@ -23,7 +23,9 @@ The flow how to create a Session is quite simple for the user.
 ```Cucumber
 Feature: Use Case Create Session
     As a user
-    I want to be able to share the data and the regex settings from my capture groups and the data which is gathered from the systems so other people could access those.
+    I want to be able to share the data and the regex settings 
+    from my capture groups and the data which is gathered from 
+    the systems so other people could access those.
 
   Scenario: There is no session open
     Given that the user didn't setup the session
