@@ -8,9 +8,6 @@
 
 In the end we will have 5 use case diagrams, number 4 and 5 will be added in the second term.
 
-Overarching use case view iterations:
-// TODO
-
 # Time for Use Case Spend
 
 | Use Case  | Documentation | Design | Coding | Testing | Total | FP |
@@ -20,3 +17,10 @@ Overarching use case view iterations:
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition ) | 3h | 1h | 13h  | n.a.  | 17h  | ? |
 | [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | 4.5h | 2h |20h | n.a.  | 26.5h  | ? |
 | [Session Management](https://github.com/VisualGameData/VIGAD/wiki/Session-Management)  | tbd | tbd | tbd | tbd | tbd | tbd |
+
+# Overarching use case view iterations
+
+## Initial Idea
+
+## Redefinition
+
