@@ -14,7 +14,7 @@ Overarching use case view iterations:
 # Time for Use Case Spend
 
 | Use Case  | Documentation | Design | Coding | Testing | Total | FP |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | No use case | 0h | 2.5h | 5h | n.a. | 7.5h | ? |
 | [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | 2.5h | 1.5h | 7h  | n.a.  | 11h  | ? |
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition ) | 3h | 1h | 13h  | n.a.  | 17h  | ? |
