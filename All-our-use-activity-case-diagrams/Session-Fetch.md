@@ -38,7 +38,7 @@ Feature: Use Case Create Session
 
 ## 2.4 Mock-up
 
-There is no mock-up because it describes the way how people would interact with the api.
+There is no Mock-up because it describes the way how people would interact with the API.
 
 # 3. Special Requirements
 
