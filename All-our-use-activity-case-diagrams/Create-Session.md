@@ -40,6 +40,10 @@ Feature: Use Case Create Session
 
 ## 2.4 Mock-up
 
+### 2.4.1 Initial draft
+
+This is the first draft of the create session pop up menu.
+
 **tbd**
 
 # 3. Special Requirements
