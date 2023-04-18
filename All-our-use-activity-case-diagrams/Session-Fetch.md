@@ -38,7 +38,7 @@ Feature: Use Case Create Session
 
 ## 2.4 Mock-up
 
-**tbd**
+There is no mock-up because it describes the way how people would interact with the api.
 
 # 3. Special Requirements
 
