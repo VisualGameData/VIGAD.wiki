@@ -16,7 +16,7 @@ The flow how to create a Session is quite simple for the user.
 
 ## 2.2 Activity Diagram
 
-![Create Session Use Case Diagram](./.attachments/Create-Session-Use-Case-Diagram.svg)
+[[/.attachments/Create-Session-Use-Case-Diagram.svg|Create Session Use Case Diagram]]
 
 ## 2.3 Feature Files
 
