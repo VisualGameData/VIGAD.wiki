@@ -12,7 +12,7 @@ In the end we will have 5 use case diagrams, number 4 and 5 will be added in the
 
 | Use Case | Documentation | Design | Coding | Testing | Total (Time) | Total (SP) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| No use case | 12h | 6h | 12h | n.a. | 30h |
+| No use case | 12h | 6h | 12h | n.a. | 30h | n.a. |
 | [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/tbd )  | 3h | 0h | 30h | 5h | 38h | n.a. |
 | [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | n.a. | 3h | 8h | n.a. | 11h | n.a. |
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h | n.a. |
