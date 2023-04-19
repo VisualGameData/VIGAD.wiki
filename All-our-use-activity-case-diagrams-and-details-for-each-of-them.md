@@ -8,15 +8,18 @@
 
 In the end we will have 5 use case diagrams, number 4 and 5 will be added in the second term.
 
-# Time for Use Case Spend
+# Story Points spent for use cases
 
-| Use Case  | Documentation | Design | Coding | Testing | Total | FP |
+| Use Case | Documentation | Design | Coding | Testing | Total (Time) | Total (SP) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| No use case | 0h | 2.5h | 5h | n.a. | 7.5h | ? |
-| [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | 2.5h | 1.5h | 7h  | n.a.  | 11h  | ? |
-| [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition ) | 3h | 1h | 13h  | n.a.  | 17h  | ? |
-| [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | 4.5h | 2h |20h | n.a.  | 26.5h  | ? |
-| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management)  | tbd | tbd | tbd | tbd | tbd | tbd |
+| No use case | 12h | 6h | 12h | n.a. | 30h |
+| [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/tbd )  | 3h | 0h | 30h | 5h | 38h | 
+| [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | n.a. | 3h | 8h | n.a. | 11h |
+| [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h |
+| [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | n.a. | 2h | 14h | n.a. | 16h |
+| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management )  | tbd | tbd | tbd | tbd | tbd |
+
+These numbers are very roughly estimated. Since we do not have access to the data of our former PM tool Zenhub, it is not possible to correctly calculate the actual time spent.
 
 # Overarching use case view iterations
 
