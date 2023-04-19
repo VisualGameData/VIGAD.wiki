@@ -44,6 +44,8 @@ Feature: Use Case Create Session
 
 This is the first draft of the create session pop up menu.
 
+![Create Session Mock-Up](./.attachments/create-ession-mock-up.png)
+
 **tbd**
 
 # 3. Special Requirements
