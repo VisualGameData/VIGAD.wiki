@@ -46,7 +46,11 @@ This is the first draft of the create session pop up menu.
 
 ![Create Session Mock-Up](./.attachments/create-session-mock-up.png)
 
-**tbd**
+### 2.4.2 Redefined Design
+
+While implementing the first draft I noticed a few possible changes for a cleaner user interface, and after discussing it with the team we decided to add these changes too.
+
+<img width="773" alt="image" src="https://user-images.githubusercontent.com/70775490/233472031-e7aaea69-8332-4af5-82ab-0f1575ad656d.png">
 
 # 3. Special Requirements
 
