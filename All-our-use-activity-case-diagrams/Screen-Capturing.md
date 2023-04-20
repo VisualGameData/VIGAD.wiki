@@ -2,19 +2,19 @@
 
 ## 1.1 Brief Description
 
-This use case a simple one. The main purpose is that the user  can select a screen/window and additionally specify an area in this view with a rectangle.
+This use case is straightforward. The primary objective is to allow the user to choose a screen or window and define a rectangular area within this view.
 
 # 2. Flow of Events
 
 ## 2.1 Basic Flow
 
-The flow how to start the screen recording is as followed
+The process for starting screen recording is as follows:
 
-1. You need to either select a screen or window of an application.
-2. Now you can start the screen capture and then the user interface will update and will show you a preview of the selected screen/window.
-3. Now you can define a specific location where the information are displayed.
-4. Then you need to [define the Regular Expression](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition ).
-5. And now the information will be captured, processed and provided via various interfaces.
+1. Choose a screen or window from an application.
+2. Initiate the screen capture process, and the user interface will update and display a preview of the selected screen/window.
+3. Define the specific location where the information will be displayed.
+4. Define the regular expression by referring to the documentation provided [here](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition).
+5. The information will be captured, processed, and made available through various interfaces.
 
 ## 2.2 Activity Diagram
 
@@ -56,13 +56,13 @@ Feature: Use Case Screen Capturing
 
 ### 2.4.1 Initial draft
 
-This was the first draft of creating the main view of the application with panel where and how to select a screen or a window.
+This is the initial draft for creating the primary view of the application, including a panel for selecting a screen or window and defining their properties.
 
 [[/.attachments/image-908ae74d-fea1-4fa1-b0ab-b24352d6c323.png|Initial draft design iteration image]]
 
 ### 2.4.2 First design iteration
 
-After another design iteration, we landed on this design, which will probably be just a temporary solution, because there probably are many things we didn't consider into this design iteration.
+After further design iterations, we have settled on this design, which may only serve as a temporary solution, as there may be various aspects that we have yet to consider in future iterations.
 
 [[/.attachments/image-200b5f80-fb5c-4423-95be-93b24704c15c.png|First design iteration image]]
 
