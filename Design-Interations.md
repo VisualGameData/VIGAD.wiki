@@ -43,3 +43,11 @@ Additionally, the Regex definition part, which changes a lot.
 ![image](https://user-images.githubusercontent.com/70775490/206904983-b60ebc56-8c40-4c0a-b82a-1be816b5949e.png)
 
 We are quite happy with the changes to the new UI.
+
+## 3. Session Settings 
+
+We have added a session settings dialogue as well as a new menu item to the bottom navigation.
+
+<img width="773" alt="image" src="https://user-images.githubusercontent.com/70775490/233478833-7ceb4e3e-6c79-405f-8755-40623b096fa9.png">
+
+![image](https://user-images.githubusercontent.com/70775490/233476922-615e364b-cf37-4f8c-961f-031bc5ce0235.png)
