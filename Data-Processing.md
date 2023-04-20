@@ -8,6 +8,8 @@ Will be added later...
 
 ## 2.1 Basic Flow
 
+The diagram simplifies the process quite a lot, so keep that in mind.
+
 <Description>
 
 ## 2.2 Activity Diagram
