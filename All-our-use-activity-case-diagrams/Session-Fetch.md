@@ -2,18 +2,18 @@
 
 ## 1.1 Brief Description
 
-With this use case the user can see how to interact with the Web API and what data he will recieve. Either the gathered data from the capture area or the regex settings.
+This use case enables the user to gain insight into how to interact with the Web API and understand the data they will receive. The data could originate from either the capture area or the regex settings.
 
 # 2. Flow of Events
 
 ## 2.1 Basic Flow
 
-This is a very simple flow.
+The following is a simple flow:
 
-1. The User of the 3rd party application has to do a GET HTTP Request to the Web API endpoint with the proper key which the user of the data will provide
-2. The Web API will validate the provided Key for security reasons
-3. Then the Data will be retrieved and afterwards send to the user/3rd party
-4. The 3rd party user will then use the data for any idea he wants
+1. The user of a third-party application must send a GET HTTP request to the Web API endpoint with the correct key, which will be provided by the data user.
+2. The Web API will authenticate the provided key for security purposes.
+3. The data will be fetched and subsequently sent to the user or third-party.
+4. The third-party user will utilize the data for any purpose they desire.
 
 ## 2.2 Activity Diagram
 
