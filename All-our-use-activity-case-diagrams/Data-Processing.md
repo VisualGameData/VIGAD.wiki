@@ -2,7 +2,7 @@
 
 ## 1.1 Brief Description
 
-Extract text from captured Video Stream.
+The user is able to extract text from a designated area on a video stream using this particular use case.
 
 # 2. Flow of Events
 
