@@ -112,7 +112,8 @@ IDE:
 Project Management:
 
 - Azure DevOps (first weeks)
-- Zenhub
+- Zenhub (not anymore after the 3st Semester because of a paywall)
+- GitHub Projects (currently)
 
 Deployment:
 
@@ -124,7 +125,7 @@ Design Iterations:
 
 Testing:
 
-- `tbd`
+- Vitest for Unit and Component Testing
 
 ## 3. Specific Requirements
 
@@ -137,13 +138,14 @@ Until the end of the 3. Semester we plan to implement:
 1. [Screen Capturing Use Case](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )
 2. [Capture Area Definition Use Case](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition)
 3. [Regex Definition Use Case](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition)
+5. [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/Data-Processing )
 
 <!-- - 3.1.1 -->
 
 Until the end of the 4. Semester, we want to implement:
 
-1. Sessions for sharing the captured data
-2. Storing the data
+5. [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management)
+6. [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch)
 
 <!-- - 3.1.5 -->
 
@@ -257,4 +259,5 @@ The Team Members are:
 - Timo
 - Kevin
 - Roman
-- Florian
+- Florian (sadly deceased)
+- Erik (newly onboarded)
