@@ -33,7 +33,9 @@ Feature: Use Case <Name>
 
 ## 2.4 Mock-up
 
-This is backend so there is no user interface.
+The Mock-up contains the logging of the found data and the start/stop button.
+
+<img width="335" alt="image" src="https://user-images.githubusercontent.com/70775490/233624340-c1367be0-3a07-4402-89f9-fbfd536fd263.png">
 
 # 3. Special Requirements
 
