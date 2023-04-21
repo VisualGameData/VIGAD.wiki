@@ -2,7 +2,7 @@
 
 ## 1.1 Brief Description
 
-Will be added later...
+Extract text from captured Video Stream.
 
 # 2. Flow of Events
 
@@ -14,11 +14,9 @@ The diagram simplifies the process quite a lot, so keep that in mind.
 
 ## 2.2 Activity Diagram
 
-<Diagram>
+![Data Processing Use Case Diagram](./.attachments/data-processing-use-case-diagrams.png)
 
 ## 2.3 Feature Files
-
-[.feature File <Name>]()
 
 ```Cucumber
 Feature: Use Case <Name>
@@ -43,7 +41,7 @@ This is backend so there is no user interface.
 
 # 4. Preconditions
 
-**(n/a)**
+ Video Stream + Capture Area and Regex have to be definied
 
 # 5. Postconditions
 
