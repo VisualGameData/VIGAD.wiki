@@ -17,7 +17,7 @@ In the end we will have 5 use case diagrams, number 4 and 5 will be added in the
 | [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | n.a. | 3h | 8h | n.a. | 11h | n.a. |
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h | n.a. |
 | [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | n.a. | 2h | 14h | n.a. | 16h | n.a. |
-| [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/tbd )  | 3h | 0h | 30h | 5h | 38h | n.a. |
+| [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/tbd )  | 4h | 1h | 30h | 5h | 38h | n.a. |
 | [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management )  | tbd | tbd | tbd | tbd | tbd | n.a. |
 | [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch) | tbd | tbd | tbd | tbd | tbd | n.a. |
 
