@@ -64,8 +64,10 @@ To store the shared data we will create a database.
 | Title | Date | Publishing organization |
 | ---------|:----------:| ----- |
 | [Vigad Blog](https://vigad.wordpress.com/) | 18.10.2022 | Vigad Team |
-| [Vigad Github](https://github.com/VisualGameData/VIGAD) | 17.11.2022 | Vigad Team |
-| [Vigad Zenhub](https://app.zenhub.com/workspaces/vigad-6375ed2fd953eb82a89b3b8c/board) | 17.11.2022 | Vigad Team |
+| [Vigad GitHub](https://github.com/VisualGameData/VIGAD) | 17.11.2022 | Vigad Team |
+| [Vigad GitHub Board](https://github.com/orgs/VisualGameData/projects/3) | 21.04.2023 | Vigad Team |
+| [Vigad Zenhub](https://app.zenhub.com/workspaces/vigad-6375ed2fd953eb82a89b3b8c/board) outdated | 17.11.2022 | Vigad Team |
+
 
 ### 1.5 Overview
 
