@@ -7,7 +7,7 @@
 5. [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management)
 6. [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch)
 
-In the end we will have 5 use case diagrams, number 4 and 5 will be added in the second term.
+In the end we will have 6 use case diagrams, number 5 and 6 will be added in the second term.
 
 # Story Points spent for use cases
 
