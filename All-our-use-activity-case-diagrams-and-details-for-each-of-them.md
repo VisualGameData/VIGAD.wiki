@@ -23,13 +23,11 @@ In the end we will have 6 use case diagrams, number 5 and 6 will be added in the
 
 These numbers are very roughly estimated. Since we do not have access to the data of our former PM tool Zenhub, it is not possible to correctly calculate the actual time spent.
 
-**Graph for FP and actual needed Effort (in Hours)**
+## Graph for FP and actual needed Effort (in Hours)
 
 ![grafik](https://user-images.githubusercontent.com/98357681/234630116-2edd1cce-5df0-47c5-9eb9-3fad6dd651cb.png)
 
 Disclaimer: Effort Value for "Create Session" is currently 0, as it is still in Progress. It will be submitted later.
-
-
 
 # Overarching use case view iterations
 
