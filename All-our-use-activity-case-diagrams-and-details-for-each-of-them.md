@@ -14,12 +14,12 @@ In the end we will have 6 use case diagrams, number 5 and 6 will be added in the
 | Use Case | Documentation | Design | Coding | Testing | Total (Time) | Total (SP) | Functional Points (FP)
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | No use case | 12h | 6h | 12h | n.a. | 30h | n.a. | n.a. |
-| [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | 1h | 3h | 8h | n.a. | 12h | n.a. | 19.74 |
-| [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h | n.a. | n.a. |
-| [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | n.a. | 2h | 14h | n.a. | 16h | n.a. | 30.08 |
-| [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/Data-Processing )  | 4h | 1h | 30h | 5h | 38h | n.a. | 63.92 |
-| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Create-Session )  | tbd | tbd | tbd | tbd | tbd | n.a. | 19.74 |
-| [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch) | tbd | tbd | tbd | tbd | tbd | n.a. | tbd |
+| [Screen Capturing](https://github.com/VisualGameData/VIGAD/wiki/Screen-Capturing )  | 1h | 3h | 8h | n.a. | 12h | n.a. | 41.82 |
+| [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h | n.a. | tbd |
+| [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | n.a. | 2h | 14h | n.a. | 16h | n.a. | 32.64 |
+| [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/Data-Processing )  | 4h | 1h | 30h | 5h | 38h | n.a. | 105.06 |
+| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Create-Session )  | tbd | tbd | tbd | tbd | tbd | n.a. | tbd |
+| [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch) | tbd | tbd | tbd | tbd | tbd | n.a. | 21.42 |
 
 These numbers are very roughly estimated. Since we do not have access to the data of our former PM tool Zenhub, it is not possible to correctly calculate the actual time spent.
 
