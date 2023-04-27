@@ -35,6 +35,10 @@ Feature: Use Case <Name>
 
 <Mock-up>
 
+## 2.5 Functional Points Calculation
+
+<Made with http://groups.umd.umich.edu/cis/course.des/cis525/js/f00/harvey/FP_Calc.html - **Use the fixed Complexity Adjustment Table configuration from our Wiki!**>
+
 # 3. Special Requirements
 
 ## 3.1 <First Special Requirement>
