@@ -25,7 +25,8 @@ These numbers are very roughly estimated. Since we do not have access to the dat
 
 ## Graph for FP and actual needed Effort (in Hours)
 
-![grafik](https://user-images.githubusercontent.com/98357681/234630116-2edd1cce-5df0-47c5-9eb9-3fad6dd651cb.png)
+![grafik](https://user-images.githubusercontent.com/98357681/234854427-e93a459b-e868-4c7a-8376-b48c2dbcd765.png)
+
 
 Disclaimer: Effort Value for "Create Session" is currently 0, as it is still in Progress. It will be submitted later.
 
