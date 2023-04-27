@@ -18,7 +18,7 @@ In the end we will have 6 use case diagrams, number 5 and 6 will be added in the
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h | n.a. | tbd |
 | [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | n.a. | 2h | 14h | n.a. | 16h | n.a. | 32.64 |
 | [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/Data-Processing )  | 4h | 1h | 30h | 5h | 38h | n.a. | 105.06 |
-| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Create-Session )  | tbd | tbd | tbd | tbd | tbd | n.a. | tbd |
+| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Create-Session )  | tbd | tbd | tbd | tbd | tbd | n.a. | 29.58 |
 | [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch) | tbd | tbd | tbd | tbd | tbd | n.a. | 21.42 |
 
 These numbers are very roughly estimated. Since we do not have access to the data of our former PM tool Zenhub, it is not possible to correctly calculate the actual time spent.
