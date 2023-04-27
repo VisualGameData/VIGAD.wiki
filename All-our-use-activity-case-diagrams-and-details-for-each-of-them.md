@@ -4,7 +4,7 @@
 2. [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )
 3. [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )
 5. [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/Data-Processing )
-5. [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management)
+5. [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Create-Session)
 6. [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch)
 
 In the end we will have 6 use case diagrams, number 5 and 6 will be added in the second term.
@@ -18,7 +18,7 @@ In the end we will have 6 use case diagrams, number 5 and 6 will be added in the
 | [Capture Area Definition](https://github.com/VisualGameData/VIGAD/wiki/Capture-Area-Definition )  | n.a. | 1h | 14h | n.a. | 15h | n.a. | n.a. |
 | [Regex Definition](https://github.com/VisualGameData/VIGAD/wiki/Regex-Definition )  | n.a. | 2h | 14h | n.a. | 16h | n.a. | 30.08 |
 | [Data Processing](https://github.com/VisualGameData/VIGAD/wiki/Data-Processing )  | 4h | 1h | 30h | 5h | 38h | n.a. | 63.92 |
-| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Session-Management )  | tbd | tbd | tbd | tbd | tbd | n.a. | 19.74 |
+| [Create Session](https://github.com/VisualGameData/VIGAD/wiki/Create-Session )  | tbd | tbd | tbd | tbd | tbd | n.a. | 19.74 |
 | [Session Fetch](https://github.com/VisualGameData/VIGAD/wiki/Session-Fetch) | tbd | tbd | tbd | tbd | tbd | n.a. | tbd |
 
 These numbers are very roughly estimated. Since we do not have access to the data of our former PM tool Zenhub, it is not possible to correctly calculate the actual time spent.
