@@ -46,6 +46,12 @@ The Mock-up contains the logging of the found data and the start/stop button.
 
 <img width="335" alt="image" src="https://user-images.githubusercontent.com/70775490/233624340-c1367be0-3a07-4402-89f9-fbfd536fd263.png">
 
+
+## 2.5 Functional Points Calculation
+
+![grafik](https://user-images.githubusercontent.com/98357681/234853067-49a5cbf5-5c2e-4282-a594-7ebf2483a4c9.png)
+
+
 # 3. Special Requirements
 
 **(n/a)**
