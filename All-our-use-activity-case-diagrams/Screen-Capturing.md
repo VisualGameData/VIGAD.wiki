@@ -72,6 +72,11 @@ We finally settled on a design which is perfect for the MVP.
 
 ![image](https://user-images.githubusercontent.com/70775490/207870011-5455fb6b-504e-460e-b6a6-6e38bbc688a6.png)
 
+## 2.5 Functional Points Calculation 
+
+![grafik](https://user-images.githubusercontent.com/98357681/234853671-55e7b6dd-4dee-41b4-a6df-26b8633b2f79.png)
+
+
 # 3. Special Requirements
 
 **(n/a)**
