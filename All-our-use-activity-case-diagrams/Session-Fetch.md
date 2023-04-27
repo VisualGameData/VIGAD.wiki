@@ -40,6 +40,9 @@ Feature: Use Case Create Session
 
 There is no Mock-up because it describes the way how people would interact with the API.
 
+## 2.5 Functional Points Calculation
+![grafik](https://user-images.githubusercontent.com/98357681/234853932-4c3d0d3a-d1df-429f-8b5f-c4c32ff1e88b.png)
+
 # 3. Special Requirements
 
 **(n/a)**
