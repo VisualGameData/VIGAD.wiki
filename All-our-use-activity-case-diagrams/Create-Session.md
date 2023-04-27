@@ -52,6 +52,9 @@ While implementing the first draft I noticed a few possible changes for a cleane
 
 ![image](https://user-images.githubusercontent.com/70775490/233476142-858e30ac-aa2f-4b6a-829f-37e2c8312419.png)
 
+## 2.5 Functional Points Calculation
+![grafik](https://user-images.githubusercontent.com/98357681/234834293-b3010445-b34d-44b9-8794-0fff7de8ee85.png)
+
 # 3. Special Requirements
 
 **(n/a)**
