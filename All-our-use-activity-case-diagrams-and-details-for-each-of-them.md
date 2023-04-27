@@ -29,6 +29,10 @@ These numbers are very roughly estimated. Since we do not have access to the dat
 
 Disclaimer: Effort Value for "Create Session" is currently 0, as it is still in Progress. It will be submitted later.
 
+## Our Complexity Adjustment Table
+
+![grafik](https://user-images.githubusercontent.com/98357681/234820668-164d033c-c4c5-4823-a44f-dbc81ab768e3.png)
+
 # Overarching use case view iterations
 
 ## Initial Idea
