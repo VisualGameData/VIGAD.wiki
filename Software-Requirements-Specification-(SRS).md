@@ -117,7 +117,7 @@ Project Management:
 
 Deployment:
 
-- Github
+- Github Actions
 
 Design Iterations:
 
