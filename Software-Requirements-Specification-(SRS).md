@@ -97,7 +97,7 @@ The technology we use is:
 Backend:
 
 - Regex definition in Typescript
-- MongoDB (`tbd`)
+- RedisDB
 
 Frontend:
 
@@ -126,6 +126,10 @@ Design Iterations:
 Testing:
 
 - Vitest for Unit and Component Testing
+
+Metrics Reports:
+
+- Codacy
 
 ## 3. Specific Requirements
 
