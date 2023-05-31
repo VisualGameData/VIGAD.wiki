@@ -167,4 +167,6 @@ n/a
 
 ## 11. Quality/Metrics
 
-n/a
+We use the metrics tool Codacy. It is directly linked to our repository and allows us to analyze the complete codebase without an extra installation. We have an overview of the quality of our app on all branches at all times. Metric issues can be defined directly in our project management for new issues and can be adjusted afterwards.
+
+<img width="1343" alt="Bildschirmfoto 2023-05-31 um 10 12 35" src="https://github.com/VisualGameData/VIGAD/assets/62931919/0ea52ed1-4b84-440c-a4fd-21f6deaa9536">
