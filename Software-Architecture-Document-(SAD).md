@@ -141,7 +141,7 @@ n/a
 
 ## 7. Deployment View
 
-Currently, there is no need for any deployments. The desktop application works as a standalone application which can be installed and isn't dependent on any other services.
+Currently, there is no need for any deployments. The desktop application works as a standalone application which can be installed and isn't dependent on any other services. The only external service VIGAD interacts with is the VIGAD-API which is used for sharing the captured data. 
 
 ## 8. Implementation View
 
