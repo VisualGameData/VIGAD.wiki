@@ -161,10 +161,12 @@ n/a
 
 ## 10. Size and Performance
 
-n/a
+The size of our released application can be easily accessed on our [Release Page](https://github.com/VisualGameData/VIGAD/releases) on GitHub. It's important to note that the application sizes may vary as updates are made. As for performance, it is difficult to provide a definitive assessment since it depends on the user's machine and its specifications.
 
 ## 11. Quality/Metrics
 
-We use the metrics tool Codacy. It is directly linked to our repository and allows us to analyze the complete codebase without an extra installation. We have an overview of the quality of our app on all branches at all times. Metric issues can be defined directly in our project management for new issues and can be adjusted afterwards.
+To ensure high code quality and overall product excellence, we have implemented two key measurements. Firstly, we utilize GitHub Actions, which generates a test coverage report for each commit made on a pull request, ensuring that everything functions as intended. Secondly, we employ Codacy, a powerful metrics tool integrated directly with our repository. Codacy enables us to analyze the entire codebase without requiring any additional installations. It provides us with a comprehensive overview of the app's quality across all branches at all times. We can define metric issues directly within our project management system, allowing us to address and fine-tune them as needed.
 
 <img width="1343" alt="Bildschirmfoto 2023-05-31 um 10 12 35" src="https://github.com/VisualGameData/VIGAD/assets/62931919/0ea52ed1-4b84-440c-a4fd-21f6deaa9536">
+
+To further enhance the user experience, we have implemented an additional GitHub Actions pipeline that automatically runs upon merging with the main branch. This pipeline is responsible for building the actual application for Windows, macOS, and Linux platforms. The built application is then saved as artifacts, allowing for easy access and distribution. This streamlined process ensures that the latest version of the application is readily available for users across multiple operating systems.
