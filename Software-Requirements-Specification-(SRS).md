@@ -232,6 +232,9 @@ The user should select either a screen or an application as his source for the c
 Regex:
 The user will be able to define capture areas on his selected source and then define regexes to process the data.
 
+Settings:
+A Popover which lets you setup and start a session to share data.
+
 #### 3.9.2 Hardware Interfaces
 
 The Desktop Application will be runnable on any common PC or Laptop.
@@ -252,7 +255,7 @@ The logo is licensed to the [Vigad Team](https://vigad.wordpress.com/) and is on
 
 ### 3.12 Applicable Standards
 
-The development will follow the common clean code standards and naming conventions. Also, we will create a definition of d which will be added here as soon as it's complete.
+The development will follow the common clean code standards and naming conventions. Also, we will create a definition of done which will be added here as soon as it's complete.
 
 ## 4. Supporting Information
 
