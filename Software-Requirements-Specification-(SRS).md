@@ -196,9 +196,9 @@ To provide the best desktop application performance, we aim to keep the response
 
 We are going to write the code by using all the most common clean code standards. For example, we will name our variables and methods by their functionalities. This will keep the code easy to read by everyone and make further development much easier.
 
-#### 3.5.2 Testing Strategy
+#### 3.5.2 Testing Approach
 
-We are working on a testing strategy. But its difficult to find a proper way to find a useful implementation, since we have a desktop application written with web development tools and program languages.
+Developing an effective testing approach for our desktop application, which is built using web development tools and programming languages, poses a challenge. However, we have found a promising solution that leverages Vitest for unit testing and component/composable testing. This choice aligns well with our web technology stack and has proven to be highly beneficial.
 
 ### 3.6 Design Constraints
 
