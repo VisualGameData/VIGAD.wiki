@@ -42,8 +42,6 @@ This document describes the architecture of the Vigad project.
 | ----------- | -------------------------------------- |
 | API         | Application programming interface      |
 | MVC         | Model view controller                  |
-| REST        | Representational state transfer        |
-| SDK         | Software development kit               |
 | SRS         | Software requirements specification    |
 | UC          | Use case                               |
 | VCS         | Version control system                 |
