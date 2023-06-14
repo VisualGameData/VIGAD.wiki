@@ -200,6 +200,8 @@ We are going to write the code by using all the most common clean code standards
 
 Developing an effective testing approach for our desktop application, which is built using web development tools and programming languages, poses a challenge. However, we have found a promising solution that leverages Vitest for unit testing and component/composable testing. This choice aligns well with our web technology stack and has proven to be highly beneficial.
 
+Furthermore, we have implemented a GitHub Actions pipeline that incorporates the command "npm run test-coverage" to execute comprehensive testing. This pipeline ensures that all tests are run, and if any of them fail, the pull request cannot be merged. This approach guarantees that only high-quality and fully functional code is integrated into the project.
+
 ### 3.6 Design Constraints
 
 We are trying to provide a modern and easy to handle design for the UI as well as for the architecture of our application. To achieve that, the functionalities will be kept as modular as possible.
