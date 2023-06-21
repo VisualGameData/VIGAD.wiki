@@ -25,10 +25,9 @@ These numbers are very roughly estimated. Since we do not have access to the dat
 
 ## Graph for FP and actual needed Effort (in Hours)
 
-![grafik](https://user-images.githubusercontent.com/98357681/234854427-e93a459b-e868-4c7a-8376-b48c2dbcd765.png)
+![grafik](https://github.com/VisualGameData/VIGAD/assets/98357681/25ecef06-37cf-47f1-b311-ecc070c7db50)
 
 
-Disclaimer: Effort Value for "Create Session" is currently 0, as it is still in Progress. It will be submitted later.
 
 ## Our Complexity Adjustment Table
 
