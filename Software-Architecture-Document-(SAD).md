@@ -123,7 +123,7 @@ n/a
 
 The MVC overview of our application would follow the way that the view is the browser window which electron provides and Vue.js controls the content of the browser window. The Controller contains as already mention Vue.js, Electron and Node.js. Vue controls the View, Node has the access to low level functionalities like the filesystem and electron provides a way to access system specific APIs and functionalities like fetching screen and application sources.
 
-![MVC Overview](https://cdn.discordapp.com/attachments/1027506708517490728/1047866674935775304/image.png)
+<img width="1339" alt="image" src="https://github.com/VisualGameData/VIGAD/assets/70775490/aa97966c-362d-4761-9617-835ab77d2b49">
 
 ### 5.2 Architecturally Significant Design Packages
 
@@ -167,6 +167,12 @@ The size of our released application can be easily accessed on our [Release Page
 
 To ensure high code quality and overall product excellence, we have implemented two key measurements. Firstly, we utilize GitHub Actions, which generates a test coverage report for each commit made on a pull request, ensuring that everything functions as intended. Secondly, we employ Codacy, a powerful metrics tool integrated directly with our repository. Codacy enables us to analyze the entire codebase without requiring any additional installations. It provides us with a comprehensive overview of the app's quality across all branches at all times. We can define metric issues directly within our project management system, allowing us to address and fine-tune them as needed.
 
+After setting up Codacy
+
 <img width="1343" alt="Bildschirmfoto 2023-05-31 um 10 12 35" src="https://github.com/VisualGameData/VIGAD/assets/62931919/0ea52ed1-4b84-440c-a4fd-21f6deaa9536">
+
+Fixing linting and code style problems our result looked like this
+
+<img width="1845" alt="image" src="https://github.com/VisualGameData/VIGAD/assets/70775490/9f4752e0-9a89-4138-863c-1a30270515cf">
 
 To further enhance the user experience, we have implemented an additional GitHub Actions pipeline that automatically runs upon merging with the main branch. This pipeline is responsible for building the actual application for Windows, macOS, and Linux platforms. The built application is then saved as artifacts, allowing for easy access and distribution. This streamlined process ensures that the latest version of the application is readily available for users across multiple operating systems.
