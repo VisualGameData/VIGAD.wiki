@@ -123,7 +123,6 @@ n/a
 
 The MVC overview of our application would follow the way that the view is the browser window which electron provides and Vue.js controls the content of the browser window. The Controller contains as already mention Vue.js, Electron and Node.js. Vue controls the View, Node has the access to low level functionalities like the filesystem and electron provides a way to access system specific APIs and functionalities like fetching screen and application sources.
 
-![MVC Overview](https://cdn.discordapp.com/attachments/1027506708517490728/1047866674935775304/image.png)
 <img width="1339" alt="image" src="https://github.com/VisualGameData/VIGAD/assets/70775490/aa97966c-362d-4761-9617-835ab77d2b49">
 
 ### 5.2 Architecturally Significant Design Packages
